@@ -23,6 +23,9 @@ The first run downloads the data and saves it next to the script.
 
 Daily US stock market and T-bill returns from the
 [Fama/French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) (CRSP).
-The library is revised every month, so your numbers can differ slightly from the video's.
+Each script's header says exactly which version of the library its video used. Episode 1 used the file built
+from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 Dec 2026. The library is updated
+every month and updates can revise past days, so anyone using a newer version may get slightly different
+final results from the video's.
 
 Not financial advice. It's mostly advice about not trusting backtests. Including this one.

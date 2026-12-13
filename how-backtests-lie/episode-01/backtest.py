@@ -8,8 +8,12 @@
 #
 # Data: daily US stock market (CRSP value-weighted, total return) and T-bill returns from the
 # Fama/French Data Library, https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html
-# The first run downloads it and saves it as market.csv. The library is revised every month, so your
-# numbers can differ slightly from the video's.
+#
+# Data version: the video used the file built from the 202610 CRSP database (its first line reads
+# "This file was created by using the 202610 CRSP database."), with data up to 30 Oct 2026,
+# downloaded on 10 Dec 2026. The library is updated every month and updates can revise past days,
+# so anyone using a newer version may get slightly different final results from the video's.
+# The first run downloads the current version and saves it as market.csv.
 #
 # Needs Python 3 and pandas (pip install pandas). Run: python backtest.py
 #
