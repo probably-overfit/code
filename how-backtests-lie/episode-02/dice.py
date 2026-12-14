@@ -1,4 +1,5 @@
-# How Backtests Lie, episode 2: "I Let a Die Decide When to Buy Stocks. It Beat the Market."
+# How Backtests Lie, episode 2: "Why Your Best Backtest Is Probably Luck"
+# Video: https://www.youtube.com/watch?v=ckyk7a0oLEw
 #
 # A thousand completely random strategies on the US stock market, 2020 to 2025, as in the video:
 #   - Day one: a coin flip puts each strategy in the market (it buys the whole US stock market) or in cash.

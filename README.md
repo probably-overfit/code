@@ -8,7 +8,7 @@ Each script is the code shown in the video, ready to copy and run.
 | Episode | Video | Code |
 |---|---|---|
 | 1. What a backtest is | [This Strategy Beat the Market. It's Lying 3 Times.](https://www.youtube.com/watch?v=ptQbElaaAJ8) | [backtest.py](how-backtests-lie/episode-01/backtest.py) |
-| 2. Overfitting | I Let a Die Decide When to Buy Stocks. It Beat the Market. | [dice.py](how-backtests-lie/episode-02/dice.py) |
+| 2. Overfitting | [Why Your Best Backtest Is Probably Luck](https://www.youtube.com/watch?v=ckyk7a0oLEw) | [dice.py](how-backtests-lie/episode-02/dice.py) |
 
 ## Running it
 
