@@ -1,5 +1,5 @@
 # How Backtests Lie, episode 3: "In-sample vs out-of-sample"
-# Video: (link added after publishing)
+# Video: https://www.youtube.com/watch?v=mpR81TtiRbc
 #
 # Two strategies that beat the US stock market in 2020-2025, then 2026 (January to October), which neither had
 # seen, as in the video:
