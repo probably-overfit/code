@@ -9,6 +9,7 @@ Each script is the code shown in the video, ready to copy and run.
 |---|---|---|
 | 1. What a backtest is | [This Strategy Beat the Market. It's Lying 3 Times.](https://www.youtube.com/watch?v=ptQbElaaAJ8) | [backtest.py](how-backtests-lie/episode-01/backtest.py) |
 | 2. Overfitting | [Why Your Best Backtest Is Probably Luck](https://www.youtube.com/watch?v=ckyk7a0oLEw) | [dice.py](how-backtests-lie/episode-02/dice.py) |
+| 3. In-sample vs out-of-sample | (video link after publishing) | [out_of_sample.py](how-backtests-lie/episode-03/out_of_sample.py) |
 
 ## Running it
 
@@ -24,7 +25,7 @@ The first run downloads the data and saves it next to the script.
 
 Daily US stock market and T-bill returns from the
 [Fama/French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) (CRSP).
-Each script's header says exactly which version of the library its video used. Episodes 1 and 2 used the file
+Each script's header says exactly which version of the library its video used. Episodes 1 to 3 used the file
 built from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 Dec 2026. The library is updated
 every month and updates can revise past days, so anyone using a newer version may get slightly different
 final results from the video's.
