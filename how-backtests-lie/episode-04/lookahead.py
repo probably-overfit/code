@@ -1,5 +1,5 @@
 # How Backtests Lie, episode 4: "Lookahead bias"
-# Video: (link added after publishing)
+# Video: https://www.youtube.com/watch?v=oYgYGors4D0
 #
 # The 10-month moving-average rule on the US stock market, 2020-2025, as in the video. At each month's end, be in the
 # market if the month's last price is above the average of the last 10 month-end prices, otherwise in cash.
