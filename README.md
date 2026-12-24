@@ -13,6 +13,7 @@ Each script is the code shown in the video, ready to copy and run.
 | 4. Lookahead bias | [One Typo Made This Backtest Beat the Market](https://www.youtube.com/watch?v=oYgYGors4D0) | [lookahead.py](how-backtests-lie/episode-04/lookahead.py) |
 | 5. Trading costs and slippage | [This Strategy Beat the Market. Until It Paid for Its Trades.](https://www.youtube.com/watch?v=sA2s35RNXjM) | [trading_costs.py](how-backtests-lie/episode-05/trading_costs.py) |
 | 6. Survivorship bias | [This Boring Strategy Turned $10,000 Into $400,000. It Cheated.](https://www.youtube.com/watch?v=spraksA0iQE) | [todays_dow.py](how-backtests-lie/episode-06/todays_dow.py) |
+| 7. Reading the metrics | (video link after publishing) | [metrics.py](how-backtests-lie/episode-07/metrics.py) |
 
 ## Running it
 
@@ -28,8 +29,8 @@ The first run downloads the data and saves it next to the script.
 
 Daily US stock market and T-bill returns from the
 [Fama/French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) (CRSP).
-Each script's header says exactly which version of the library its video used. Episodes 1 to 5 used the file
-built from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 Dec 2026 (episode 5: 17 Dec). The library is updated
+Each script's header says exactly which version of the library its video used. Episodes 1 to 5 and 7 used the file
+built from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 Dec 2026 (episodes 5 and 7: 17 Dec). The library is updated
 every month and updates can revise past days, so anyone using a newer version may get slightly different
 final results from the video's.
 
