@@ -15,10 +15,12 @@ Each script is the code shown in the video, ready to copy and run.
 | 6. Survivorship bias | [This Boring Strategy Turned $10,000 Into $400,000. It Cheated.](https://www.youtube.com/watch?v=spraksA0iQE) | [todays_dow.py](how-backtests-lie/episode-06/todays_dow.py) |
 | 7. Reading the metrics | (video link after publishing) | [metrics.py](how-backtests-lie/episode-07/metrics.py) |
 | 8. Walk-forward testing | (video link after publishing) | [walk_forward.py](how-backtests-lie/episode-08/walk_forward.py) |
+| 9. Machine learning | (video link after publishing) | [machine_learning.py](how-backtests-lie/episode-09/machine_learning.py) |
 
 ## Running it
 
-You need Python 3, pandas and numpy (`pip install pandas numpy`). Then, inside an episode's folder, run its script:
+You need Python 3, pandas and numpy (`pip install pandas numpy`). Episode 9 also needs Python 3.12+ and scikit-learn 1.10+
+(`pip install scikit-learn`). Then, inside an episode's folder, run its script:
 
 ```
 python backtest.py
@@ -30,8 +32,8 @@ The first run downloads the data and saves it next to the script.
 
 Daily US stock market and T-bill returns from the
 [Fama/French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) (CRSP).
-Each script's header says exactly which version of the library its video used. Episodes 1 to 5 and 7 to 8 used the file
-built from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 Dec 2026 (episodes 5 and 7 to 8: 17 Dec). The library is updated
+Each script's header says exactly which version of the library its video used. Episodes 1 to 5 and 7 to 9 used the file
+built from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 Dec 2026 (episodes 5 and 7 to 9: 17 Dec). The library is updated
 every month and updates can revise past days, so anyone using a newer version may get slightly different
 final results from the video's.
 
