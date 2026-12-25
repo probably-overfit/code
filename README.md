@@ -12,6 +12,7 @@ Each script is the code shown in the video, ready to copy and run.
 | 3. In-sample vs out-of-sample | [This Strategy Beat the Market for 6 Years. Then 2026 Happened.](https://www.youtube.com/watch?v=mpR81TtiRbc) | [out_of_sample.py](how-backtests-lie/episode-03/out_of_sample.py) |
 | 4. Lookahead bias | [One Typo Made This Backtest Beat the Market](https://www.youtube.com/watch?v=oYgYGors4D0) | [lookahead.py](how-backtests-lie/episode-04/lookahead.py) |
 | 5. Trading costs and slippage | [This Strategy Beat the Market. Until It Paid for Its Trades.](https://www.youtube.com/watch?v=sA2s35RNXjM) | [trading_costs.py](how-backtests-lie/episode-05/trading_costs.py) |
+| 6. Survivorship bias | (video link after publishing) | [todays_dow.py](how-backtests-lie/episode-06/todays_dow.py) |
 
 ## Running it
 
@@ -31,5 +32,8 @@ Each script's header says exactly which version of the library its video used. E
 built from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 Dec 2026 (episode 5: 17 Dec). The library is updated
 every month and updates can revise past days, so anyone using a newer version may get slightly different
 final results from the video's.
+
+Episode 6 uses yearly company returns collected from the companies' own SEC filings instead. They are in the episode's folder
+(`returns.csv`), with a link to the filing behind each number.
 
 Not financial advice. It's mostly advice about not trusting backtests. Including this one.
