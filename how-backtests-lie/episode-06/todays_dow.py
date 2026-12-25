@@ -10,9 +10,11 @@
 #   4. Today's 30 split in two: those already in the Dow in January 2000, and those added later.
 #   5. What $10,000 became in some of the companies the Dow dropped.
 #
-# Data: returns.csv has one row per company and year, with a link to the SEC filing behind each number.
+# Data: returns.csv has one row per company and year, collected from the companies' own annual reports and proxy
+# statements.
 #   published        the company's own "$100 invested" table or chart, or its pay table's shareholder return
-#   price+dividend   worked out from the year-end share price and the year's dividends in the filings
+#   price+dividend   worked out from the year-end share price and the year's dividends (a few of those prices are
+#                    themselves worked out from other figures in the reports)
 #   assumption       General Motors 2009, counted as a total loss (it went bankrupt that June)
 # lists.json has today's list ("today"), the first January of companies listed after 2000 ("start"), and the real
 # list each January ("real").

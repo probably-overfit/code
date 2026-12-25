@@ -33,7 +33,7 @@ built from the 202610 CRSP database (data up to 30 Oct 2026), downloaded on 10 D
 every month and updates can revise past days, so anyone using a newer version may get slightly different
 final results from the video's.
 
-Episode 6 uses yearly company returns collected from the companies' own SEC filings instead. They are in the episode's folder
-(`returns.csv`), with a link to the filing behind each number.
+Episode 6 uses yearly company returns collected from the companies' own reports instead. They are in the episode's
+folder (`returns.csv`).
 
 Not financial advice. It's mostly advice about not trusting backtests. Including this one.
