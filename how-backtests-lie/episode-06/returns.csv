@@ -1,1017 +1,1017 @@
-ticker,year,return,method,note
-AA,2000,-0.181009,published,table AA 2001-02-22 DEF14A
-AA,2001,0.073171,published,table AA 2005-02-22 DEF14A
-AA,2002,-0.340909,published,table AA 2005-02-22 DEF14A
-AA,2003,0.706897,published,table AA 2005-02-22 DEF14A
-AA,2004,-0.161616,published,table AA 2005-02-22 DEF14A
-AA,2005,-0.039216,published,table AA 2006-02-21 DEF14A
-AA,2006,0.041667,published,table AA 2010-02-18 10-K
-AA,2007,0.240000,published,table AA 2010-02-18 10-K
-AA,2008,-0.685484,published,table AA 2010-02-18 10-K
-AA,2009,0.487179,published,table AA 2010-02-18 10-K
-AA,2010,-0.040000,published,table AA 2015-02-19 10-K
-AA,2011,-0.427083,published,table AA 2015-02-19 10-K
-AA,2012,0.018182,published,table AA 2015-02-19 10-K
-AA,2013,0.232143,published,table AA 2015-02-19 10-K
-AAPL,2000,-0.190000,published,picture 2005-03-15 DEF14A
-AAPL,2001,-0.395062,published,picture 2005-03-15 DEF14A
-AAPL,2002,-0.061224,published,picture 2005-03-15 DEF14A
-AAPL,2003,0.413043,published,picture 2005-03-15 DEF14A
-AAPL,2004,0.876923,published,picture 2005-03-15 DEF14A
-AAPL,2005,1.770000,published,table AAPL 2009 10-K
-AAPL,2006,0.433213,published,table AAPL 2009 10-K
-AAPL,2007,0.994962,published,table AAPL 2009 10-K
-AAPL,2008,-0.258838,published,table AAPL 2009 10-K
-AAPL,2009,0.630324,published,table AAPL 2009 10-K
-AAPL,2010,0.528902,published,table AAPL 2010-10-27 10-K
-AAPL,2011,0.380000,published,table AAPL 2015-10-28 10-K
-AAPL,2012,0.659420,published,table AAPL 2015-10-28 10-K
-AAPL,2013,-0.257642,published,table AAPL 2015-10-28 10-K
-AAPL,2014,0.494118,published,table AAPL 2015-10-28 10-K
-AAPL,2015,0.157480,published,table AAPL 2015-10-28 10-K
-AAPL,2016,0.000000,published,table AAPL 2020-10-30 10-K
-AAPL,2017,0.400000,published,table AAPL 2020-10-30 10-K
-AAPL,2018,0.485714,published,table AAPL 2020-10-30 10-K
-AAPL,2019,-0.019231,published,table AAPL 2020-10-30 10-K
-AAPL,2020,1.078431,published,table AAPL 2020-10-30 10-K
-AAPL,2021,0.320000,published,table AAPL 2025-10-31 10-K
-AAPL,2022,0.030303,published,table AAPL 2025-10-31 10-K
-AAPL,2023,0.139706,published,table AAPL 2025-10-31 10-K
-AAPL,2024,0.341935,published,table AAPL 2025-10-31 10-K
-AAPL,2025,0.125000,published,table AAPL 2025-10-31 10-K
-AIG,2005,0.048500,published,table AIG 2010-02-26 10-K
-AIG,2006,0.060467,published,table AIG 2010-02-26 10-K
-AIG,2007,-0.177354,published,table AIG 2010-02-26 10-K
-AIG,2008,-0.970919,published,table AIG 2010-02-26 10-K
-AMGN,2000,0.064698,published,table AMGN 2001-04-04 DEF14A
-AMGN,2001,-0.117332,published,table AMGN 2005-03-30 DEF14A
-AMGN,2002,-0.143465,published,table AMGN 2005-03-30 DEF14A
-AMGN,2003,0.278206,published,table AMGN 2005-03-30 DEF14A
-AMGN,2004,0.038204,published,table AMGN 2005-03-30 DEF14A
-AMGN,2005,0.229343,published,table AMGN 2006-03-22 DEF14A
-AMGN,2006,-0.133816,published,table AMGN 2010-03-01 10-K
-AMGN,2007,-0.320154,published,table AMGN 2010-03-01 10-K
-AMGN,2008,0.243542,published,table AMGN 2010-03-01 10-K
-AMGN,2009,-0.020440,published,table AMGN 2010-03-01 10-K
-AMGN,2010,-0.029500,published,table AMGN 2015-02-19 10-K
-AMGN,2011,0.182277,published,table AMGN 2015-02-19 10-K
-AMGN,2012,0.362646,published,table AMGN 2015-02-19 10-K
-AMGN,2013,0.345187,published,table AMGN 2015-02-19 10-K
-AMGN,2014,0.423212,published,table AMGN 2015-02-19 10-K
-AMGN,2015,0.039700,published,table AMGN 2020-02-12 10-K
-AMGN,2016,-0.075503,published,table AMGN 2020-02-12 10-K
-AMGN,2017,0.223159,published,table AMGN 2020-02-12 10-K
-AMGN,2018,0.150889,published,table AMGN 2020-02-12 10-K
-AMGN,2019,0.276181,published,table AMGN 2020-02-12 10-K
-AMGN,2020,-0.020000,published,table AMGN 2025-02-14 10-K
-AMGN,2021,0.008776,published,table AMGN 2025-02-14 10-K
-AMGN,2022,0.204835,published,table AMGN 2025-02-14 10-K
-AMGN,2023,0.135169,published,table AMGN 2025-02-14 10-K
-AMGN,2024,-0.067081,published,table AMGN 2025-02-14 10-K
-AMGN,2025,0.296558,published,table AMGN 2026-02-13 10-K
-AMZN,2000,-0.800000,published,picture 2005-04-05 DEF14A
-AMZN,2001,-0.300000,published,picture 2005-04-05 DEF14A
-AMZN,2002,0.785714,published,picture 2005-04-05 DEF14A
-AMZN,2003,1.760000,published,picture 2005-04-05 DEF14A
-AMZN,2004,-0.159420,published,picture 2005-04-05 DEF14A
-AMZN,2005,0.064574,price+dividend,price+dividend AMZN proxies
-AMZN,2006,-0.163097,price+dividend,price+dividend AMZN proxies
-AMZN,2007,1.347694,price+dividend,price+dividend AMZN proxies
-AMZN,2008,-0.446459,price+dividend,price+dividend AMZN proxies
-AMZN,2009,1.623245,price+dividend,price+dividend AMZN proxies
-AMZN,2010,0.338091,price+dividend,price+dividend AMZN proxies
-AMZN,2011,-0.038333,price+dividend,price+dividend AMZN proxies
-AMZN,2012,0.449278,price+dividend,price+dividend AMZN proxies
-AMZN,2013,0.589628,price+dividend,price+dividend AMZN proxies
-AMZN,2014,-0.221771,price+dividend,price+dividend AMZN proxies
-AMZN,2015,1.177831,price+dividend,price+dividend AMZN proxies
-AMZN,2016,0.109456,price+dividend,price+dividend AMZN proxies
-AMZN,2017,0.559564,price+dividend,price+dividend AMZN proxies
-AMZN,2018,0.284317,price+dividend,price+dividend AMZN proxies
-AMZN,2019,0.230278,price+dividend,price+dividend AMZN proxies
-AMZN,2020,0.762561,price+dividend,price+dividend AMZN proxies
-AMZN,2021,0.020000,published,pay table AMZN 2026 DEF14A
-AMZN,2022,-0.490196,published,pay table AMZN 2026 DEF14A
-AMZN,2023,0.788462,published,pay table AMZN 2026 DEF14A
-AMZN,2024,0.451613,published,pay table AMZN 2026 DEF14A
-AMZN,2025,0.051852,published,pay table AMZN 2026 DEF14A
-ATT,2000,-0.652632,published,table ATT 2001-03-30 DEF14A
-ATT,2001,0.342857,published,table ATT 2005-04-29 10-K/A
-ATT,2002,-0.276596,published,table ATT 2005-04-29 10-K/A
-ATT,2003,-0.176471,published,table ATT 2005-04-29 10-K/A
-ATT,2004,0.000000,published,table ATT 2005-04-29 10-K/A
-AXP,2000,-0.002986,published,table AXP 2001-03-16 DEF14A
-AXP,2001,-0.345000,published,table AXP 2006-03-22 DEF14A
-AXP,2002,0.001374,published,table AXP 2006-03-22 DEF14A
-AXP,2003,0.374752,published,table AXP 2006-03-22 DEF14A
-AXP,2004,0.175003,published,table AXP 2006-03-22 DEF14A
-AXP,2005,0.050496,published,table AXP 2006-03-22 DEF14A
-AXP,2006,0.190051,price+dividend,price+dividend AXP proxies
-AXP,2007,-0.132191,price+dividend,price+dividend AXP proxies
-AXP,2008,-0.629566,price+dividend,price+dividend AXP proxies
-AXP,2009,1.223181,price+dividend,price+dividend AXP proxies
-AXP,2010,0.076999,price+dividend,price+dividend AXP proxies
-AXP,2011,0.115797,price+dividend,price+dividend AXP proxies
-AXP,2012,0.235531,price+dividend,price+dividend AXP proxies
-AXP,2013,0.593946,price+dividend,price+dividend AXP proxies
-AXP,2014,0.036592,price+dividend,price+dividend AXP proxies
-AXP,2015,-0.242200,published,table AXP 2020-02-13 10-K
-AXP,2016,0.085775,published,table AXP 2020-02-13 10-K
-AXP,2017,0.362056,published,table AXP 2020-02-13 10-K
-AXP,2018,-0.026323,published,table AXP 2020-02-13 10-K
-AXP,2019,0.325147,published,table AXP 2020-02-13 10-K
-AXP,2020,-0.011500,published,table AXP 2025-02-07 10-K
-AXP,2021,0.368842,published,table AXP 2025-02-07 10-K
-AXP,2022,-0.085286,published,table AXP 2025-02-07 10-K
-AXP,2023,0.286903,published,table AXP 2025-02-07 10-K
-AXP,2024,0.603152,published,table AXP 2025-02-07 10-K
-AXP,2025,0.260181,published,table AXP 2026-02-06 10-K
-BA,2000,0.612613,published,table BA 2001-03-23 DEF14A
-BA,2001,-0.404404,published,table BA 2005-03-18 DEF14A
-BA,2002,-0.134569,published,table BA 2005-03-18 DEF14A
-BA,2003,0.303406,published,table BA 2005-03-18 DEF14A
-BA,2004,0.248753,published,table BA 2005-03-18 DEF14A
-BA,2005,0.378308,published,table BA 2006-03-24 DEF14A
-BA,2006,0.282603,price+dividend,price+dividend BA proxies
-BA,2007,0.000788,price+dividend,price+dividend BA proxies
-BA,2008,-0.493597,price+dividend,price+dividend BA proxies
-BA,2009,0.307945,price+dividend,price+dividend BA proxies
-BA,2010,0.236653,price+dividend,price+dividend BA proxies
-BA,2011,0.150015,price+dividend,price+dividend BA proxies
-BA,2012,0.052079,price+dividend,price+dividend BA proxies
-BA,2013,0.840167,price+dividend,price+dividend BA proxies
-BA,2014,-0.024984,price+dividend,price+dividend BA proxies
-BA,2015,0.141791,price+dividend,price+dividend BA proxies
-BA,2016,0.109136,price+dividend,price+dividend BA proxies
-BA,2017,0.932682,price+dividend,price+dividend BA proxies
-BA,2018,0.117934,price+dividend,price+dividend BA proxies
-BA,2019,0.035597,price+dividend,price+dividend BA proxies
-BA,2020,-0.336582,price+dividend,price+dividend BA proxies
-BA,2021,-0.060000,published,pay table BA 2026-03-06 DEF14A
-BA,2022,-0.053191,published,pay table BA 2026-03-06 DEF14A
-BA,2023,0.370787,published,pay table BA 2026-03-06 DEF14A
-BA,2024,-0.319672,published,pay table BA 2026-03-06 DEF14A
-BA,2025,0.216867,published,pay table BA 2026-03-06 DEF14A
-BAC,2009,0.072443,price+dividend,price+dividend BAC proxies
-BAC,2010,-0.111554,price+dividend,price+dividend BAC proxies
-BAC,2011,-0.580210,price+dividend,price+dividend BAC proxies
-BAC,2012,1.095324,price+dividend,price+dividend BAC proxies
-BAC,2013,0.344531,price+dividend,price+dividend BAC proxies
-C,2000,0.235300,published,table C 2005-03-15 DEF14A
-C,2001,0.000971,published,table C 2005-03-15 DEF14A
-C,2002,-0.238415,published,table C 2005-03-15 DEF14A
-C,2003,0.415419,published,table C 2005-03-15 DEF14A
-C,2004,0.027234,published,table C 2005-03-15 DEF14A
-C,2005,0.043800,published,table C 2010-02-26 10-K
-C,2006,0.188159,published,table C 2010-02-26 10-K
-C,2007,-0.432672,published,table C 2010-02-26 10-K
-C,2008,-0.734082,published,table C 2010-02-26 10-K
-C,2009,-0.505077,published,table C 2010-02-26 10-K
-CAT,2000,0.033600,published,picture 2005-02-24 DEF14A
-CAT,2001,0.136300,published,table CAT 2006-04-17 DEF14A
-CAT,2002,-0.098654,published,table CAT 2006-04-17 DEF14A
-CAT,2003,0.861453,published,table CAT 2006-04-17 DEF14A
-CAT,2004,0.198426,published,table CAT 2006-04-17 DEF14A
-CAT,2005,0.207152,published,table CAT 2006-04-17 DEF14A
-CAT,2006,0.078860,published,table CAT 2010-02-19 10-K
-CAT,2007,0.204853,published,table CAT 2010-02-19 10-K
-CAT,2008,-0.367894,published,table CAT 2010-02-19 10-K
-CAT,2009,0.330981,published,table CAT 2010-02-19 10-K
-CAT,2010,0.686800,published,table CAT 2015-02-17 10-K
-CAT,2011,-0.015295,published,table CAT 2015-02-17 10-K
-CAT,2012,0.015894,published,table CAT 2015-02-17 10-K
-CAT,2013,0.034372,published,table CAT 2015-02-17 10-K
-CAT,2014,0.034319,published,table CAT 2015-02-17 10-K
-CAT,2015,-0.229700,published,table CAT 2020-02-19 10-K
-CAT,2016,0.421005,published,table CAT 2020-02-19 10-K
-CAT,2017,0.750320,published,table CAT 2020-02-19 10-K
-CAT,2018,-0.175583,published,table CAT 2020-02-19 10-K
-CAT,2019,0.195125,published,table CAT 2020-02-19 10-K
-CAT,2020,0.269700,published,table CAT 2025-02-14 10-K
-CAT,2021,0.159486,published,table CAT 2025-02-14 10-K
-CAT,2022,0.185980,published,table CAT 2025-02-14 10-K
-CAT,2023,0.259507,published,table CAT 2025-02-14 10-K
-CAT,2024,0.246601,published,table CAT 2025-02-14 10-K
-CAT,2025,0.603075,published,table CAT 2026-02-13 10-K
-CRM,2005,1.996226,published,table CRM 2010-03-11 10-K
-CRM,2006,0.067715,published,table CRM 2010-03-11 10-K
-CRM,2007,0.184364,published,table CRM 2010-03-11 10-K
-CRM,2008,-0.487381,published,table CRM 2010-03-11 10-K
-CRM,2009,1.388202,published,table CRM 2010-03-11 10-K
-CRM,2010,1.032000,published,table CRM 2015-03-06 10-K
-CRM,2011,-0.095472,published,table CRM 2015-03-06 10-K
-CRM,2012,0.473341,published,table CRM 2015-03-06 10-K
-CRM,2013,0.406573,published,table CRM 2015-03-06 10-K
-CRM,2014,-0.067209,published,table CRM 2015-03-06 10-K
-CRM,2015,0.210000,published,table CRM 2020-03-05 10-K
-CRM,2016,0.157025,published,table CRM 2020-03-05 10-K
-CRM,2017,0.442857,published,table CRM 2020-03-05 10-K
-CRM,2018,0.331683,published,table CRM 2020-03-05 10-K
-CRM,2019,0.200743,published,table CRM 2020-03-05 10-K
-CRM,2020,0.240000,published,table CRM 2025-03-05 10-K
-CRM,2021,0.032258,published,table CRM 2025-03-05 10-K
-CRM,2022,-0.281250,published,table CRM 2025-03-05 10-K
-CRM,2023,0.673913,published,table CRM 2025-03-05 10-K
-CRM,2024,0.214286,published,table CRM 2025-03-05 10-K
-CRM,2025,-0.377483,published,table CRM 2026-03-02 10-K
-CSCO,2000,1.022059,published,table CSCO 2001-09-28 DEF14A
-CSCO,2001,-0.696364,published,table CSCO 2001-09-28 DEF14A
-CSCO,2002,-0.379697,published,table CSCO 2005-09-26 DEF14A
-CSCO,2003,0.614240,published,table CSCO 2005-09-26 DEF14A
-CSCO,2004,0.096445,published,table CSCO 2005-09-26 DEF14A
-CSCO,2005,-0.084659,published,table CSCO 2005-09-26 DEF14A
-CSCO,2006,-0.055838,published,table CSCO 2006-09-25 DEF14A
-CSCO,2007,0.602373,published,table CSCO 2010-09-21 10-K
-CSCO,2008,-0.225740,published,table CSCO 2010-09-21 10-K
-CSCO,2009,-0.024503,published,table CSCO 2010-09-21 10-K
-CSCO,2010,0.054350,published,table CSCO 2010-09-21 10-K
-CSCO,2011,-0.302700,published,table CSCO 2015-09-08 10-K
-CSCO,2012,-0.002151,published,table CSCO 2015-09-08 10-K
-CSCO,2013,0.674044,published,table CSCO 2015-09-08 10-K
-CSCO,2014,0.050395,published,table CSCO 2015-09-08 10-K
-CSCO,2015,0.126441,published,table CSCO 2015-09-08 10-K
-CSCO,2016,0.112600,published,table CSCO 2020-09-03 10-K
-CSCO,2017,0.068938,published,table CSCO 2020-09-03 10-K
-CSCO,2018,0.394097,published,table CSCO 2020-09-03 10-K
-CSCO,2019,0.364717,published,table CSCO 2020-09-03 10-K
-CSCO,2020,-0.152959,published,table CSCO 2020-09-03 10-K
-CSCO,2021,0.231300,published,table CSCO 2025-09-03 10-K
-CSCO,2022,-0.156745,published,table CSCO 2025-09-03 10-K
-CSCO,2023,0.185496,published,table CSCO 2025-09-03 10-K
-CSCO,2024,-0.051263,published,table CSCO 2025-09-03 10-K
-CSCO,2025,0.474482,published,table CSCO 2025-09-03 10-K
-CVX,2000,0.005711,published,table CVX 2001-03-20 DEF14A
-CVX,2001,0.092300,published,picture CVX 2006-03-20 DEF14A
-CVX,2002,-0.231438,published,picture CVX 2006-03-20 DEF14A
-CVX,2003,0.351757,published,picture CVX 2006-03-20 DEF14A
-CVX,2004,0.254847,published,picture CVX 2006-03-20 DEF14A
-CVX,2005,0.113413,published,picture CVX 2006-03-20 DEF14A
-CVX,2006,0.330632,price+dividend,price+dividend CVX proxies; December 2005 price derived from the return index in the 2006 proxy
-CVX,2007,0.300014,price+dividend,price+dividend CVX proxies
-CVX,2008,-0.180328,price+dividend,price+dividend CVX proxies
-CVX,2009,0.076788,price+dividend,price+dividend CVX proxies
-CVX,2010,0.222107,price+dividend,price+dividend CVX proxies
-CVX,2011,0.199890,price+dividend,price+dividend CVX proxies
-CVX,2012,0.049342,price+dividend,price+dividend CVX proxies
-CVX,2013,0.191141,price+dividend,price+dividend CVX proxies
-CVX,2014,-0.068209,price+dividend,price+dividend CVX proxies
-CVX,2015,-0.159922,price+dividend,price+dividend CVX proxies
-CVX,2016,0.356047,price+dividend,price+dividend CVX proxies
-CVX,2017,0.100340,price+dividend,price+dividend CVX proxies
-CVX,2018,-0.095215,price+dividend,price+dividend CVX proxies
-CVX,2019,0.151485,price+dividend,price+dividend CVX proxies
-CVX,2020,-0.256410,price+dividend,price+dividend CVX proxies
-CVX,2021,0.460000,published,pay table CVX 2026-04 DEF14A
-CVX,2022,0.582192,published,pay table CVX 2026-04 DEF14A
-CVX,2023,-0.138528,published,pay table CVX 2026-04 DEF14A
-CVX,2024,0.015075,published,pay table CVX 2026-04 DEF14A
-CVX,2025,0.099010,published,pay table CVX 2026-04 DEF14A
-DD,2000,-0.244444,published,table DD 2001-03-21 DEF14A
-DD,2001,-0.091270,published,picture 2005-03-18 DEF14A
-DD,2002,0.029112,published,picture 2005-03-18 DEF14A
-DD,2003,0.118812,published,picture 2005-03-18 DEF14A
-DD,2004,0.103666,published,picture 2005-03-18 DEF14A
-DD,2005,-0.110000,published,table DD 2010-02-17 10-K
-DD,2006,0.191011,published,table DD 2010-02-17 10-K
-DD,2007,-0.066038,published,table DD 2010-02-17 10-K
-DD,2008,-0.404040,published,table DD 2010-02-17 10-K
-DD,2009,0.423729,published,table DD 2010-02-17 10-K
-DD,2010,0.550000,published,table DD 2015-02-05 10-K
-DD,2011,-0.050000,published,table DD 2016-02-04 10-K
-DD,2012,0.020000,published,table DD 2017-02-02 10-K
-DD,2013,0.490196,published,table DD 2017-02-02 10-K
-DD,2014,0.171053,published,table DD 2017-02-02 10-K
-DD,2015,-0.028090,published,table DD 2017-02-02 10-K
-DD,2016,0.132948,published,table DD 2017-02-02 10-K
-DD,2017,0.266093,price+dividend,"price+dividend, 1.282 DowDuPont shares per DuPont share"
-DD,2018,-0.231520,published,table DD 2020-02-14 10-K
-DD,2019,-0.139648,published,table DD 2020-02-14 10-K
-DIS,2000,0.482014,published,table DIS 2001-01-12 DEF14A
-DIS,2001,-0.506757,published,table DIS 2005-01-06 DEF14A
-DIS,2002,-0.178082,published,table DIS 2005-01-06 DEF14A
-DIS,2003,0.350000,published,table DIS 2005-01-06 DEF14A
-DIS,2004,0.123457,published,table DIS 2005-01-06 DEF14A
-DIS,2005,0.082171,price+dividend,price+dividend DIS proxies
-DIS,2006,0.288962,price+dividend,price+dividend DIS proxies
-DIS,2007,0.122614,price+dividend,price+dividend DIS proxies
-DIS,2008,-0.037511,price+dividend,price+dividend DIS proxies
-DIS,2009,-0.158473,price+dividend,price+dividend DIS proxies
-DIS,2010,0.238148,price+dividend,price+dividend DIS proxies
-DIS,2011,-0.083383,price+dividend,price+dividend DIS proxies
-DIS,2012,0.753316,price+dividend,price+dividend DIS proxies
-DIS,2013,0.261285,price+dividend,price+dividend DIS proxies
-DIS,2014,0.374444,price+dividend,price+dividend DIS proxies
-DIS,2015,0.181091,price+dividend,price+dividend DIS proxies
-DIS,2016,-0.084660,price+dividend,price+dividend DIS proxies
-DIS,2017,0.078290,price+dividend,price+dividend DIS proxies
-DIS,2018,0.203409,price+dividend,price+dividend DIS proxies
-DIS,2019,0.126390,price+dividend,price+dividend DIS proxies
-DIS,2020,-0.050246,price+dividend,price+dividend DIS proxies
-DIS,2021,0.436200,published,pay table DIS 2026-01-22 DEF14A
-DIS,2022,-0.464072,published,pay table DIS 2026-01-22 DEF14A
-DIS,2023,-0.140704,published,pay table DIS 2026-01-22 DEF14A
-DIS,2024,0.193831,published,pay table DIS 2026-01-22 DEF14A
-DIS,2025,0.192123,published,pay table DIS 2026-01-22 DEF14A
-DOW,2020,0.065229,price+dividend,price+dividend DOW proxies
-DOW,2021,0.072432,price+dividend,price+dividend DOW proxies
-DOW,2022,-0.062236,price+dividend,price+dividend DOW proxies
-DOW,2023,0.143878,price+dividend,price+dividend DOW proxies
-DOW,2024,-0.217177,price+dividend,price+dividend DOW proxies
-EK,2000,-0.379019,price+dividend,price+dividend EK proxies
-EK,2001,-0.196546,price+dividend,price+dividend EK proxies
-EK,2002,0.251784,price+dividend,price+dividend EK proxies
-EK,2003,-0.234589,price+dividend,price+dividend EK proxies
-EK,2004,0.275808,price+dividend,price+dividend EK 2005 filings
-GE,2000,-0.060000,published,picture 2005-03-04 DEF14A
-GE,2001,-0.148936,published,picture 2005-03-04 DEF14A
-GE,2002,-0.375000,published,picture 2005-03-04 DEF14A
-GE,2003,0.300000,published,picture 2005-03-04 DEF14A
-GE,2004,0.215385,published,picture 2005-03-04 DEF14A
-GE,2005,-0.010000,published,table GE 2010-02-19 10-K
-GE,2006,0.090909,published,table GE 2010-02-19 10-K
-GE,2007,0.027778,published,table GE 2010-02-19 10-K
-GE,2008,-0.540541,published,table GE 2010-02-19 10-K
-GE,2009,-0.039216,published,table GE 2010-02-19 10-K
-GE,2010,0.240000,published,table GE 2015-02-27 10-K
-GE,2011,0.016129,published,table GE 2015-02-27 10-K
-GE,2012,0.206349,published,table GE 2015-02-27 10-K
-GE,2013,0.381579,published,table GE 2015-02-27 10-K
-GE,2014,-0.066667,published,table GE 2015-02-27 10-K
-GE,2015,0.280000,published,table GE 2020-02-24 10-K
-GE,2016,0.039062,published,table GE 2020-02-24 10-K
-GE,2017,-0.428571,published,table GE 2020-02-24 10-K
-GE,2018,-0.552632,published,table GE 2020-02-24 10-K
-GM,2000,-0.280000,published,picture 2005-04-29 DEF14A
-GM,2001,0.000000,published,picture 2005-04-29 DEF14A
-GM,2002,-0.222222,published,picture 2005-04-29 DEF14A
-GM,2003,0.535714,published,picture 2005-04-29 DEF14A
-GM,2004,-0.209302,published,picture 2005-04-29 DEF14A
-GM,2005,-0.465302,price+dividend,price+dividend GM proxies
-GM,2006,0.633368,price+dividend,price+dividend GM proxies
-GM,2007,-0.157227,price+dividend,price+dividend GM proxies
-GM,2008,-0.851346,price+dividend,price+dividend GM proxies
-GM,2009,-1.000000,assumption,assumption: total loss (bankruptcy June 2009)
-GOOGL,2005,1.151875,price+dividend,price+dividend GOOGL proxies
-GOOGL,2006,0.109965,price+dividend,price+dividend GOOGL proxies
-GOOGL,2007,0.501650,price+dividend,price+dividend GOOGL proxies
-GOOGL,2008,-0.555085,price+dividend,price+dividend GOOGL proxies
-GOOGL,2009,1.015212,price+dividend,price+dividend GOOGL proxies
-GOOGL,2010,-0.041953,price+dividend,price+dividend GOOGL proxies
-GOOGL,2011,0.087429,price+dividend,price+dividend GOOGL proxies
-GOOGL,2012,0.095185,price+dividend,price+dividend GOOGL proxies
-GOOGL,2013,0.584311,price+dividend,price+dividend GOOGL proxies
-GOOGL,2014,-0.056794,price+dividend,"price GOOGL 2015 DEF14A, A+C share"
-GOOGL,2015,0.441641,price+dividend,price+dividend GOOGL proxies
-GOOGL,2016,0.017051,price+dividend,price+dividend GOOGL proxies
-GOOGL,2017,0.355757,price+dividend,price+dividend GOOGL proxies
-GOOGL,2018,-0.010312,price+dividend,price+dividend GOOGL proxies
-GOOGL,2019,0.291046,price+dividend,price+dividend GOOGL proxies
-GOOGL,2020,0.310287,price+dividend,price+dividend GOOGL proxies
-GOOGL,2021,0.651700,published,pay table GOOGL 2026 DEF14A
-GOOGL,2022,-0.386692,published,pay table GOOGL 2026 DEF14A
-GOOGL,2023,0.588253,published,pay table GOOGL 2026 DEF14A
-GOOGL,2024,0.356206,published,pay table GOOGL 2026 DEF14A
-GOOGL,2025,0.654216,published,pay table GOOGL 2026 DEF14A
-GS,2000,0.061300,published,table GS 2005-02-24 DEF14A
-GS,2001,0.097805,published,table GS 2005-02-24 DEF14A
-GS,2002,-0.109776,published,table GS 2005-02-24 DEF14A
-GS,2003,0.231199,published,table GS 2005-02-24 DEF14A
-GS,2004,0.102428,published,table GS 2005-02-24 DEF14A
-GS,2005,0.290853,published,table GS 2006-02-27 DEF14A
-GS,2006,0.512824,price+dividend,price+dividend GS proxies
-GS,2007,0.131151,price+dividend,price+dividend GS proxies
-GS,2008,-0.645297,price+dividend,price+dividend GS proxies
-GS,2009,1.156729,price+dividend,price+dividend GS proxies
-GS,2010,0.005400,published,table GS 2015-02-23 10-K
-GS,2011,-0.456037,published,table GS 2015-02-23 10-K
-GS,2012,0.433717,published,table GS 2015-02-23 10-K
-GS,2013,0.407856,published,table GS 2015-02-23 10-K
-GS,2014,0.107800,published,table GS 2015-02-23 10-K
-GS,2015,-0.057900,published,table GS 2020-02-21 10-K
-GS,2016,0.349114,published,table GS 2020-02-21 10-K
-GS,2017,0.077419,published,table GS 2020-02-21 10-K
-GS,2018,-0.335183,published,table GS 2020-02-21 10-K
-GS,2019,0.404547,published,table GS 2020-02-21 10-K
-GS,2020,0.174800,published,table GS 2025-02-27 10-K
-GS,2021,0.475911,published,table GS 2025-02-27 10-K
-GS,2022,-0.078609,published,table GS 2025-02-27 10-K
-GS,2023,0.159114,published,table GS 2025-02-27 10-K
-GS,2024,0.520305,published,table GS 2025-02-27 10-K
-GS,2025,0.566099,published,table GS 2026-02-25 10-K
-HD,2000,-0.192800,published,table HD 2005-04-11 DEF14A
-HD,2001,0.108028,published,table HD 2005-04-11 DEF14A
-HD,2002,-0.574240,published,table HD 2005-04-11 DEF14A
-HD,2003,0.711922,published,table HD 2005-04-11 DEF14A
-HD,2004,0.149103,published,table HD 2005-04-11 DEF14A
-HD,2005,-0.000323,published,table HD 2006-04-14 DEF14A
-HD,2006,0.016705,published,table HD 2010-03-25 10-K
-HD,2007,-0.217434,published,table HD 2010-03-25 10-K
-HD,2008,-0.267664,published,table HD 2010-03-25 10-K
-HD,2009,0.350043,published,table HD 2010-03-25 10-K
-HD,2010,0.351100,published,table HD 2015-03-26 10-K
-HD,2011,0.258234,published,table HD 2015-03-26 10-K
-HD,2012,0.532765,published,table HD 2015-03-26 10-K
-HD,2013,0.165867,published,table HD 2015-03-26 10-K
-HD,2014,0.388262,published,table HD 2015-03-26 10-K
-HD,2015,0.228800,published,table HD 2020-03-25 10-K
-HD,2016,0.123372,published,table HD 2020-03-25 10-K
-HD,2017,0.532599,published,table HD 2020-03-25 10-K
-HD,2018,-0.090424,published,table HD 2020-03-25 10-K
-HD,2019,0.270748,published,table HD 2020-03-25 10-K
-HD,2020,0.215800,published,table HD 2025-03-21 10-K
-HD,2021,0.381642,published,table HD 2025-03-21 10-K
-HD,2022,-0.114359,published,table HD 2025-03-21 10-K
-HD,2023,0.153189,published,table HD 2025-03-21 10-K
-HD,2024,0.187806,published,table HD 2025-03-21 10-K
-HD,2025,-0.067832,published,table HD 2026-03-18 10-K
-HON,2000,-0.170000,published,picture HON 2005-03-14 DEF14A
-HON,2001,-0.265060,published,picture HON 2005-03-14 DEF14A
-HON,2002,-0.278689,published,picture HON 2005-03-14 DEF14A
-HON,2003,0.431818,published,picture HON 2005-03-14 DEF14A
-HON,2004,0.079365,published,picture HON 2005-03-14 DEF14A
-HON,2005,0.075500,published,picture 2010-02-12 10-K
-HON,2006,0.241655,published,picture 2010-02-12 10-K
-HON,2007,0.386401,published,picture 2010-02-12 10-K
-HON,2008,-0.453495,published,picture 2010-02-12 10-K
-HON,2009,0.238189,published,picture 2010-02-12 10-K
-HON,2010,0.395100,published,picture 2015-02-13 10-K
-HON,2011,0.048312,published,picture 2015-02-13 10-K
-HON,2012,0.198496,published,picture 2015-02-13 10-K
-HON,2013,0.470504,published,picture 2015-02-13 10-K
-HON,2014,0.115112,published,picture 2015-02-13 10-K
-HON,2015,0.058000,published,table HON 2020-02-14 10-K
-HON,2016,0.149811,published,table HON 2020-02-14 10-K
-HON,2017,0.351007,published,table HON 2020-02-14 10-K
-HON,2018,-0.082203,published,table HON 2020-02-14 10-K
-HON,2019,0.366945,published,table HON 2020-02-14 10-K
-HON,2020,0.229700,published,table HON 2025-02-14 10-K
-HON,2021,-0.002928,published,table HON 2025-02-14 10-K
-HON,2022,0.049017,published,table HON 2025-02-14 10-K
-HON,2023,0.000233,published,table HON 2025-02-14 10-K
-HON,2024,0.100117,published,table HON 2025-02-14 10-K
-HON,2025,-0.063342,published,table HON 2026-02-17 10-K
-HPQ,2000,0.613095,published,table HPQ 2001-01-25 DEF14A
-HPQ,2001,-0.631183,price+dividend,price+dividend HPQ proxies
-HPQ,2002,-0.042187,price+dividend,price+dividend HPQ proxies
-HPQ,2003,0.427848,price+dividend,price+dividend HPQ proxies
-HPQ,2004,-0.146583,price+dividend,price+dividend HPQ proxies
-HPQ,2005,0.519829,price+dividend,price+dividend HPQ proxies
-HPQ,2006,0.395400,published,table HPQ 2010-12-15 10-K
-HPQ,2007,0.343844,published,table HPQ 2010-12-15 10-K
-HPQ,2008,-0.254320,published,table HPQ 2010-12-15 10-K
-HPQ,2009,0.251448,published,table HPQ 2010-12-15 10-K
-HPQ,2010,-0.108120,published,table HPQ 2010-12-15 10-K
-HPQ,2011,-0.359000,published,table HPQ 2015-12-16 10-K
-HPQ,2012,-0.467395,published,table HPQ 2015-12-16 10-K
-HPQ,2013,0.809315,published,table HPQ 2015-12-16 10-K
-IBM,2000,-0.208428,published,table IBM 2001-03-12 DEF14A
-IBM,2001,0.430015,published,table IBM 2005-03-07 DEF14A
-IBM,2002,-0.354770,published,table IBM 2005-03-07 DEF14A
-IBM,2003,0.205093,published,table IBM 2005-03-07 DEF14A
-IBM,2004,0.071915,published,table IBM 2005-03-07 DEF14A
-IBM,2005,-0.158319,published,table IBM 2006-03-09 DEF14A
-IBM,2006,0.197695,published,table IBM 2010-02-23 10-K
-IBM,2007,0.128360,published,table IBM 2010-02-23 10-K
-IBM,2008,-0.207648,published,table IBM 2010-02-23 10-K
-IBM,2009,0.586153,published,table IBM 2010-02-23 10-K
-IBM,2010,0.142800,published,table IBM 2015-02-24 10-K
-IBM,2011,0.274239,published,table IBM 2015-02-24 10-K
-IBM,2012,0.059333,published,table IBM 2015-02-24 10-K
-IBM,2013,-0.001815,published,table IBM 2015-02-24 10-K
-IBM,2014,-0.123977,published,table IBM 2015-02-24 10-K
-IBM,2015,-0.114100,published,table IBM 2020-02-25 10-K
-IBM,2016,0.251834,published,table IBM 2020-02-25 10-K
-IBM,2017,-0.039766,published,table IBM 2020-02-25 10-K
-IBM,2018,-0.225373,published,table IBM 2020-02-25 10-K
-IBM,2019,0.235665,published,table IBM 2020-02-25 10-K
-IBM,2020,-0.009600,published,table IBM 2025-02-25 10-K
-IBM,2021,0.170032,published,table IBM 2025-02-25 10-K
-IBM,2022,0.107094,published,table IBM 2025-02-25 10-K
-IBM,2023,0.218723,published,table IBM 2025-02-25 10-K
-IBM,2024,0.392773,published,table IBM 2025-02-25 10-K
-IBM,2025,0.382562,published,table IBM 2026-02-24 10-K
-INTC,2000,-0.276271,published,table INTC 2001-04-11 DEF14A
-INTC,2001,0.083333,published,table INTC 2005-03-29 DEF14A
-INTC,2002,-0.487179,published,table INTC 2005-03-29 DEF14A
-INTC,2003,0.900000,published,table INTC 2005-03-29 DEF14A
-INTC,2004,-0.236842,published,table INTC 2005-03-29 DEF14A
-INTC,2005,0.062500,published,table INTC 2006-03-28 DEF14A
-INTC,2006,-0.168224,published,table INTC 2010-02-22 10-K
-INTC,2007,0.348315,published,table INTC 2010-02-22 10-K
-INTC,2008,-0.458333,published,table INTC 2010-02-22 10-K
-INTC,2009,0.492308,published,table INTC 2010-02-22 10-K
-INTC,2010,0.060000,published,table INTC 2015-02-13 10-K
-INTC,2011,0.216981,published,table INTC 2015-02-13 10-K
-INTC,2012,-0.147287,published,table INTC 2015-02-13 10-K
-INTC,2013,0.318182,published,table INTC 2015-02-13 10-K
-INTC,2014,0.510345,published,table INTC 2015-02-13 10-K
-INTC,2015,-0.040000,published,table INTC 2020-01-24 10-K
-INTC,2016,0.072917,published,table INTC 2020-01-24 10-K
-INTC,2017,0.310680,published,table INTC 2020-01-24 10-K
-INTC,2018,0.037037,published,table INTC 2020-01-24 10-K
-INTC,2019,0.320000,published,table INTC 2024-01-26 10-K
-INTC,2020,-0.196970,published,table INTC 2024-01-26 10-K
-INTC,2021,0.113208,published,table INTC 2024-01-26 10-K
-INTC,2022,-0.466102,published,table INTC 2024-01-26 10-K
-INTC,2023,0.952381,published,table INTC 2024-01-26 10-K
-INTC,2024,-0.593496,published,table INTC 2025-01-31 10-K (last two values)
-IP,2000,-0.251534,published,table IP 2001-03-26 DEF14A
-IP,2001,0.027027,published,table IP 2005-04-06 DEF14A
-IP,2002,-0.118421,published,table IP 2005-04-06 DEF14A
-IP,2003,0.268657,published,table IP 2005-04-06 DEF14A
-IP,2004,0.000000,published,table IP 2005-04-06 DEF14A
-JNJ,2000,0.142700,published,table JNJ 2005-03-15 DEF14A
-JNJ,2001,0.138181,published,table JNJ 2005-03-15 DEF14A
-JNJ,2002,-0.078733,published,table JNJ 2005-03-15 DEF14A
-JNJ,2003,-0.020698,published,table JNJ 2005-03-15 DEF14A
-JNJ,2004,0.251406,published,table JNJ 2005-03-15 DEF14A
-JNJ,2005,-0.033385,published,table JNJ 2006-03-15 DEF14A
-JNJ,2006,0.124483,published,table JNJ 2010-03-01 10-K
-JNJ,2007,0.036073,published,table JNJ 2010-03-01 10-K
-JNJ,2008,-0.077716,published,table JNJ 2010-03-01 10-K
-JNJ,2009,0.112770,published,table JNJ 2010-03-01 10-K
-JNJ,2010,-0.005794,published,picture 2015-02-24 10-K
-JNJ,2011,0.098895,published,picture 2015-02-24 10-K
-JNJ,2012,0.107963,published,picture 2015-02-24 10-K
-JNJ,2013,0.345478,published,picture 2015-02-24 10-K
-JNJ,2014,0.173357,published,picture 2015-02-24 10-K
-JNJ,2015,0.011600,published,table JNJ 2020-02-18 10-K
-JNJ,2016,0.153223,published,table JNJ 2020-02-18 10-K
-JNJ,2017,0.244043,published,table JNJ 2020-02-18 10-K
-JNJ,2018,-0.051402,published,table JNJ 2020-02-18 10-K
-JNJ,2019,0.162127,published,table JNJ 2020-02-18 10-K
-JNJ,2020,0.108500,published,table JNJ 2025-02-13 10-K
-JNJ,2021,0.114479,published,table JNJ 2025-02-13 10-K
-JNJ,2022,0.059657,published,table JNJ 2025-02-13 10-K
-JNJ,2023,-0.086013,published,table JNJ 2025-02-13 10-K
-JNJ,2024,-0.047973,published,table JNJ 2025-02-13 10-K
-JNJ,2025,0.474939,published,table JNJ 2026-02-11 10-K
-JPM,2000,-0.100200,published,picture 2005-04-04 DEF14A
-JPM,2001,-0.175372,published,picture 2005-04-04 DEF14A
-JPM,2002,-0.306739,published,picture 2005-04-04 DEF14A
-JPM,2003,0.530327,published,picture 2005-04-04 DEF14A
-JPM,2004,0.062119,published,picture 2005-04-04 DEF14A
-JPM,2005,0.056800,published,table JPM 2010-02-24 10-K
-JPM,2006,0.254164,published,table JPM 2010-02-24 10-K
-JPM,2007,-0.071073,published,table JPM 2010-02-24 10-K
-JPM,2008,-0.254061,published,table JPM 2010-02-24 10-K
-JPM,2009,0.340919,published,table JPM 2010-02-24 10-K
-JPM,2010,0.023000,published,table JPM 2015-02-24 10-K
-JPM,2011,-0.199707,published,table JPM 2015-02-24 10-K
-JPM,2012,0.361793,published,table JPM 2015-02-24 10-K
-JPM,2013,0.367118,published,table JPM 2015-02-24 10-K
-JPM,2014,0.098806,published,table JPM 2015-02-24 10-K
-JPM,2015,0.083700,published,table JPM 2020-02-25 10-K
-JPM,2016,0.345575,published,table JPM 2020-02-25 10-K
-JPM,2017,0.267384,published,table JPM 2020-02-25 10-K
-JPM,2018,-0.066501,published,table JPM 2020-02-25 10-K
-JPM,2019,0.472699,published,table JPM 2020-02-25 10-K
-JPM,2020,-0.055200,published,table JPM 2025-02-14 10-K
-JPM,2021,0.277307,published,table JPM 2025-02-14 10-K
-JPM,2022,-0.125953,published,table JPM 2025-02-14 10-K
-JPM,2023,0.307452,published,table JPM 2025-02-14 10-K
-JPM,2024,0.442680,published,table JPM 2025-02-14 10-K
-JPM,2025,0.373255,published,table JPM 2026-02-13 10-K
-KO,2000,0.060000,published,picture 2005-03-08 DEF14A
-KO,2001,-0.216981,published,picture 2005-03-08 DEF14A
-KO,2002,-0.048193,published,picture 2005-03-08 DEF14A
-KO,2003,0.177215,published,picture 2005-03-08 DEF14A
-KO,2004,-0.161290,published,picture 2005-03-08 DEF14A
-KO,2005,-0.010000,published,picture 2010-02-26 10-K
-KO,2006,0.232323,published,picture 2010-02-26 10-K
-KO,2007,0.311475,published,picture 2010-02-26 10-K
-KO,2008,-0.243750,published,picture 2010-02-26 10-K
-KO,2009,0.305785,published,picture 2010-02-26 10-K
-KO,2010,0.190000,published,table KO 2015-02-25 10-K
-KO,2011,0.092437,published,table KO 2015-02-25 10-K
-KO,2012,0.069231,published,table KO 2015-02-25 10-K
-KO,2013,0.172662,published,table KO 2015-02-25 10-K
-KO,2014,0.049080,published,table KO 2015-02-25 10-K
-KO,2015,0.050000,published,table KO 2020-02-24 10-K
-KO,2016,0.000000,published,table KO 2020-02-24 10-K
-KO,2017,0.142857,published,table KO 2020-02-24 10-K
-KO,2018,0.066667,published,table KO 2020-02-24 10-K
-KO,2019,0.203125,published,table KO 2020-02-24 10-K
-KO,2020,0.020000,published,table KO 2025-02-20 10-K
-KO,2021,0.117647,published,table KO 2025-02-20 10-K
-KO,2022,0.105263,published,table KO 2025-02-20 10-K
-KO,2023,-0.039683,published,table KO 2025-02-20 10-K
-KO,2024,0.082645,published,table KO 2025-02-20 10-K
-KO,2025,0.156250,published,table KO 2026-02-20 10-K
-MCD,2000,-0.153005,published,table MCD 2001-04-05 DEF14A
-MCD,2001,-0.211765,published,picture 2005-04-06 DEF14A
-MCD,2002,-0.388060,published,picture 2005-04-06 DEF14A
-MCD,2003,0.560976,published,picture 2005-04-06 DEF14A
-MCD,2004,0.328125,published,picture 2005-04-06 DEF14A
-MCD,2005,0.072676,price+dividend,price+dividend MCD proxies
-MCD,2006,0.344306,price+dividend,price+dividend MCD proxies
-MCD,2007,0.362734,price+dividend,price+dividend MCD proxies
-MCD,2008,0.083263,price+dividend,price+dividend MCD proxies
-MCD,2009,0.036983,price+dividend,price+dividend MCD proxies
-MCD,2010,0.265535,price+dividend,price+dividend MCD proxies
-MCD,2011,0.340021,price+dividend,price+dividend MCD proxies
-MCD,2012,-0.092196,price+dividend,price+dividend MCD proxies
-MCD,2013,0.135359,price+dividend,price+dividend MCD proxies
-MCD,2014,-0.000515,price+dividend,price+dividend MCD proxies
-MCD,2015,0.300000,published,table MCD 2020-02-26 10-K
-MCD,2016,0.069231,published,table MCD 2020-02-26 10-K
-MCD,2017,0.446043,published,table MCD 2020-02-26 10-K
-MCD,2018,0.059701,published,table MCD 2020-02-26 10-K
-MCD,2019,0.136150,published,table MCD 2020-02-26 10-K
-MCD,2020,0.110000,published,table MCD 2025-02-25 10-K
-MCD,2021,0.279279,published,table MCD 2025-02-25 10-K
-MCD,2022,0.007042,published,table MCD 2025-02-25 10-K
-MCD,2023,0.146853,published,table MCD 2025-02-25 10-K
-MCD,2024,0.006098,published,table MCD 2025-02-25 10-K
-MCD,2025,0.081081,published,table MCD 2026-02-24 10-K
-MDLZ,2009,0.055493,price+dividend,price+dividend MDLZ proxies
-MDLZ,2010,0.201987,price+dividend,price+dividend MDLZ proxies
-MDLZ,2011,0.222469,price+dividend,price+dividend MDLZ proxies
-MDLZ,2012,0.113669,price+dividend,"price+dividend+Kraft Foods Group shares, MDLZ 2013-04-03 DEF14A"
-MMM,2000,0.261377,published,table MMM 2001-04-02 DEF14A
-MMM,2001,0.001585,published,table MMM 2005-03-28 DEF14A
-MMM,2002,0.064082,published,table MMM 2005-03-28 DEF14A
-MMM,2003,0.405948,published,table MMM 2005-03-28 DEF14A
-MMM,2004,-0.017451,published,table MMM 2005-03-28 DEF14A
-MMM,2005,-0.034647,published,table MMM 2006-03-27 DEF14A
-MMM,2006,0.029290,price+dividend,price+dividend MMM proxies; December 2005 price = value / shares in the 2007 proxy
-MMM,2007,0.106634,price+dividend,price+dividend MMM proxies
-MMM,2008,-0.293880,price+dividend,price+dividend MMM proxies
-MMM,2009,0.472193,price+dividend,price+dividend MMM proxies
-MMM,2010,0.069312,price+dividend,price+dividend MMM proxies
-MMM,2011,-0.027462,price+dividend,price+dividend MMM proxies
-MMM,2012,0.164933,price+dividend,price+dividend MMM proxies
-MMM,2013,0.537857,price+dividend,price+dividend MMM proxies
-MMM,2014,0.196007,price+dividend,price+dividend MMM proxies
-MMM,2015,-0.058301,price+dividend,price+dividend MMM proxies
-MMM,2016,0.214883,price+dividend,price+dividend MMM proxies
-MMM,2017,0.344403,price+dividend,price+dividend MMM proxies
-MMM,2018,-0.167354,price+dividend,price+dividend MMM proxies
-MMM,2019,-0.043875,price+dividend,price+dividend MMM proxies
-MMM,2020,0.024090,price+dividend,price+dividend MMM proxies
-MMM,2021,0.050000,published,pay table MMM 2026-03-25 DEF14A
-MMM,2022,-0.295238,published,pay table MMM 2026-03-25 DEF14A
-MMM,2023,-0.040541,published,pay table MMM 2026-03-25 DEF14A
-MMM,2024,0.464789,published,pay table MMM 2026-03-25 DEF14A
-MMM,2025,0.269231,published,pay table MMM 2026-03-25 DEF14A
-MO,2000,1.000870,price+dividend,price+dividend MO proxies
-MO,2001,0.092500,price+dividend,price+dividend MO proxies
-MO,2002,-0.062814,price+dividend,price+dividend MO proxies
-MO,2003,0.407846,price+dividend,price+dividend MO proxies
-MO,2004,0.174568,price+dividend,price+dividend MO proxies
-MO,2005,0.272995,price+dividend,price+dividend MO proxies
-MO,2006,0.192987,price+dividend,price+dividend MO proxies
-MO,2007,0.179337,price+dividend,"price+dividend+Kraft shares, MO 2008 DEF14A"
-MO,2008,-0.202831,price+dividend,"price+dividend+PMI shares, MO 2009-04 DEF14A"
-MRK,2000,0.416800,published,table MRK 2001-03-22 DEF14A
-MRK,2001,-0.358700,published,table MRK 2006-03-09 DEF14A
-MRK,2002,-0.010759,published,table MRK 2006-03-09 DEF14A
-MRK,2003,-0.113493,published,table MRK 2006-03-09 DEF14A
-MRK,2004,-0.276400,published,table MRK 2009-02-27 10-K
-MRK,2005,0.040630,published,table MRK 2009-02-27 10-K
-MRK,2006,0.426560,published,table MRK 2009-02-27 10-K
-MRK,2007,0.373487,published,table MRK 2009-02-27 10-K
-MRK,2008,-0.453097,published,table MRK 2009-02-27 10-K
-MRK,2009,0.251974,price+dividend,price+dividend MRK proxies
-MRK,2010,0.028600,published,table MRK 2015-02-27 10-K
-MRK,2011,0.095372,published,table MRK 2015-02-27 10-K
-MRK,2012,0.131268,published,table MRK 2015-02-27 10-K
-MRK,2013,0.268084,published,table MRK 2015-02-27 10-K
-MRK,2014,0.169461,published,table MRK 2015-02-27 10-K
-MRK,2015,-0.040000,published,table MRK 2020-02-26 10-K
-MRK,2016,0.151042,published,table MRK 2020-02-26 10-K
-MRK,2017,-0.015385,published,table MRK 2020-02-26 10-K
-MRK,2018,0.401654,published,table MRK 2020-02-26 10-K
-MRK,2019,0.222951,published,table MRK 2020-02-26 10-K
-MRK,2020,-0.072000,published,table MRK 2025-02-25 10-K
-MRK,2021,0.018319,published,table MRK 2025-02-25 10-K
-MRK,2022,0.493122,published,table MRK 2025-02-25 10-K
-MRK,2023,0.009922,published,table MRK 2025-02-25 10-K
-MRK,2024,-0.062456,published,table MRK 2025-02-25 10-K
-MRK,2025,0.097917,published,table MRK 2026-02-24 10-K
-MSFT,2000,-0.112782,published,picture MSFT 2000-09-28 DEF14A
-MSFT,2001,-0.090000,published,table MSFT 2005-09-28 DEF14A
-MSFT,2002,-0.252747,published,table MSFT 2005-09-28 DEF14A
-MSFT,2003,-0.058824,published,table MSFT 2005-09-28 DEF14A
-MSFT,2004,0.125000,published,table MSFT 2005-09-28 DEF14A
-MSFT,2005,-0.027778,published,table MSFT 2005-09-28 DEF14A
-MSFT,2006,-0.049565,published,table MSFT 2006-10-04 DEF14A
-MSFT,2007,0.281974,price+dividend,price+dividend MSFT proxies; June 2006 price derived from the return index in the 2006 proxy
-MSFT,2008,-0.051578,price+dividend,price+dividend MSFT proxies
-MSFT,2009,-0.117048,price+dividend,price+dividend MSFT proxies
-MSFT,2010,-0.010097,price+dividend,price+dividend MSFT proxies
-MSFT,2011,0.157757,price+dividend,price+dividend MSFT proxies
-MSFT,2012,0.207308,price+dividend,price+dividend MSFT proxies
-MSFT,2013,0.159366,price+dividend,price+dividend MSFT proxies
-MSFT,2014,0.239543,price+dividend,price+dividend MSFT proxies
-MSFT,2015,0.088489,price+dividend,price+dividend MSFT proxies
-MSFT,2016,0.191619,price+dividend,price+dividend MSFT proxies
-MSFT,2017,0.377565,price+dividend,price+dividend MSFT proxies
-MSFT,2018,0.454954,price+dividend,price+dividend MSFT proxies
-MSFT,2019,0.377142,price+dividend,price+dividend MSFT proxies
-MSFT,2020,0.534413,price+dividend,price+dividend MSFT proxies
-MSFT,2021,0.342145,price+dividend,price+dividend MSFT proxies
-MSFT,2022,-0.042783,price+dividend,price+dividend MSFT proxies
-MSFT,2023,0.336526,price+dividend,price+dividend MSFT proxies
-MSFT,2024,0.321284,price+dividend,price+dividend MSFT proxies
-MSFT,2025,0.120327,price+dividend,price+dividend MSFT proxies
-NKE,2000,-0.030000,published,picture NKE 2005-08-12 DEF14A (read by eye)
-NKE,2001,-0.030204,price+dividend,price+dividend NKE proxies
-NKE,2002,0.319465,price+dividend,price+dividend NKE proxies
-NKE,2003,0.051721,price+dividend,price+dividend NKE proxies
-NKE,2004,0.283979,price+dividend,price+dividend NKE proxies
-NKE,2005,0.168658,price+dividend,price+dividend NKE proxies
-NKE,2006,-0.008637,price+dividend,price+dividend NKE proxies
-NKE,2007,0.430955,price+dividend,price+dividend NKE proxies
-NKE,2008,0.220176,price+dividend,price+dividend NKE proxies
-NKE,2009,-0.151236,price+dividend,price+dividend NKE proxies
-NKE,2010,0.287292,price+dividend,price+dividend NKE proxies
-NKE,2011,0.183338,price+dividend,price+dividend NKE proxies
-NKE,2012,0.297454,price+dividend,price+dividend NKE proxies
-NKE,2013,0.154927,price+dividend,price+dividend NKE proxies
-NKE,2014,0.262407,price+dividend,price+dividend NKE proxies
-NKE,2015,0.335977,price+dividend,price+dividend NKE proxies
-NKE,2016,0.098456,price+dividend,price+dividend NKE proxies
-NKE,2017,-0.027707,price+dividend,price+dividend NKE proxies
-NKE,2018,0.369692,price+dividend,price+dividend NKE proxies
-NKE,2019,0.086351,price+dividend,price+dividend NKE proxies
-NKE,2020,0.290316,price+dividend,price+dividend NKE proxies
-NKE,2021,0.395111,price+dividend,price+dividend NKE proxies
-NKE,2022,-0.120328,price+dividend,price+dividend NKE proxies
-NKE,2023,-0.103197,price+dividend,price+dividend NKE proxies
-NKE,2024,-0.083222,price+dividend,price+dividend NKE proxies
-NKE,2025,-0.346028,price+dividend,price+dividend NKE proxies
-NVDA,2000,1.719065,published,table NVDA 2010-03-18 10-K
-NVDA,2001,1.576906,published,table NVDA 2010-03-18 10-K
-NVDA,2002,-0.844661,published,table NVDA 2010-03-18 10-K
-NVDA,2003,1.270413,published,table NVDA 2010-03-18 10-K
-NVDA,2004,-0.009095,published,table NVDA 2010-03-18 10-K
-NVDA,2005,1.021400,published,table NVDA 2010-03-18 10-K
-NVDA,2006,0.360888,published,table NVDA 2010-03-18 10-K
-NVDA,2007,0.189211,published,table NVDA 2010-03-18 10-K
-NVDA,2008,-0.690989,published,table NVDA 2010-03-18 10-K
-NVDA,2009,0.996142,published,table NVDA 2010-03-18 10-K
-NVDA,2010,0.543900,published,table NVDA 2015-03-12 10-K
-NVDA,2011,-0.372498,published,table NVDA 2015-03-12 10-K
-NVDA,2012,-0.162675,published,table NVDA 2015-03-12 10-K
-NVDA,2013,0.277244,published,table NVDA 2015-03-12 10-K
-NVDA,2014,0.344272,published,table NVDA 2015-03-12 10-K
-NVDA,2015,0.414300,published,table NVDA 2020-02-20 10-K
-NVDA,2016,2.815951,published,table NVDA 2020-02-20 10-K
-NVDA,2017,1.177046,published,table NVDA 2020-02-20 10-K
-NVDA,2018,-0.341833,published,table NVDA 2020-02-20 10-K
-NVDA,2019,0.564024,published,table NVDA 2020-02-20 10-K
-NVDA,2020,1.077900,published,table NVDA 2025-02-26 10-K
-NVDA,2021,0.759757,published,table NVDA 2025-02-26 10-K
-NVDA,2022,-0.107532,published,table NVDA 2025-02-26 10-K
-NVDA,2023,1.998161,published,table NVDA 2025-02-26 10-K
-NVDA,2024,1.337503,published,table NVDA 2025-02-26 10-K
-NVDA,2025,0.316232,published,table NVDA 2026-02-25 10-K
-PFE,2005,-0.106000,published,table PFE 2010-02-26 10-K
-PFE,2006,0.152125,published,table PFE 2010-02-26 10-K
-PFE,2007,-0.081553,published,table PFE 2010-02-26 10-K
-PFE,2008,-0.168076,published,table PFE 2010-02-26 10-K
-PFE,2009,0.081321,published,table PFE 2010-02-26 10-K
-PFE,2010,0.003000,published,table PFE 2015-02-27 10-K
-PFE,2011,0.288136,published,table PFE 2015-02-27 10-K
-PFE,2012,0.203560,published,table PFE 2015-02-27 10-K
-PFE,2013,0.262379,published,table PFE 2015-02-27 10-K
-PFE,2014,0.052980,published,table PFE 2015-02-27 10-K
-PFE,2015,0.071000,published,table PFE 2020-02-27 10-K
-PFE,2016,0.044818,published,table PFE 2020-02-27 10-K
-PFE,2017,0.157283,published,table PFE 2020-02-27 10-K
-PFE,2018,0.248649,published,table PFE 2020-02-27 10-K
-PFE,2019,-0.069264,published,table PFE 2020-02-27 10-K
-PFE,2020,0.034000,published,table PFE 2025-02-27 10-K
-PG,2000,-0.355503,published,table PG 2001-08-24 DEF14A
-PG,2001,0.192206,published,table PG 2001-08-24 DEF14A
-PG,2002,0.437183,published,table PG 2005-08-30 DEF14A
-PG,2003,0.017715,published,table PG 2005-08-30 DEF14A
-PG,2004,0.244228,published,table PG 2005-08-30 DEF14A
-PG,2005,-0.012547,published,table PG 2005-08-30 DEF14A
-PG,2006,0.075626,published,table PG 2006-08-29 DEF14A
-PG,2007,0.120370,published,table PG 2010-08-13 10-K
-PG,2008,0.016529,published,table PG 2010-08-13 10-K
-PG,2009,-0.138211,published,table PG 2010-08-13 10-K
-PG,2010,0.207547,published,table PG 2010-08-13 10-K
-PG,2011,0.090000,published,table PG 2015-08-07 10-K
-PG,2012,0.000000,published,table PG 2015-08-07 10-K
-PG,2013,0.293578,published,table PG 2015-08-07 10-K
-PG,2014,0.056738,published,table PG 2015-08-07 10-K
-PG,2015,0.026846,published,table PG 2015-08-07 10-K
-PG,2016,0.120000,published,table PG 2020-08-06 10-K
-PG,2017,0.062500,published,table PG 2020-08-06 10-K
-PG,2018,-0.075630,published,table PG 2020-08-06 10-K
-PG,2019,0.454545,published,table PG 2020-08-06 10-K
-PG,2020,0.118750,published,table PG 2020-08-06 10-K
-PG,2021,0.160000,published,table PG 2025-08-04 10-K
-PG,2022,0.086207,published,table PG 2025-08-04 10-K
-PG,2023,0.087302,published,table PG 2025-08-04 10-K
-PG,2024,0.109489,published,table PG 2025-08-04 10-K
-PG,2025,-0.006579,published,table PG 2025-08-04 10-K
-SBC,2000,0.000000,published,table SBC 2001-03-12 DEF14A
-SBC,2001,-0.160000,published,table SBC 2005-03-11 DEF14A
-SBC,2002,-0.285714,published,table SBC 2005-03-11 DEF14A
-SBC,2003,0.016667,published,table SBC 2005-03-11 DEF14A
-SBC,2004,0.049180,published,table SBC 2005-03-11 DEF14A
-SBC,2005,0.000000,published,picture SBC 2010-02-25 10-K
-SBC,2006,0.540000,published,picture SBC 2010-02-25 10-K
-SBC,2007,0.201299,published,picture SBC 2010-02-25 10-K
-SBC,2008,-0.281081,published,picture SBC 2010-02-25 10-K
-SBC,2009,0.052632,published,picture SBC 2010-02-25 10-K
-SBC,2010,0.120000,published,picture SBC 2015-02-20 10-K
-SBC,2011,0.089286,published,picture SBC 2015-02-20 10-K
-SBC,2012,0.172131,published,picture SBC 2015-02-20 10-K
-SBC,2013,0.097902,published,picture SBC 2015-02-20 10-K
-SBC,2014,0.006369,published,picture SBC 2015-02-20 10-K
-SBC,2015,0.080679,price+dividend,price+dividend SBC 2016-02-18 10-K
-SHW,2000,0.280000,published,table SHW 2005-03-10 DEF14A
-SHW,2001,0.078125,published,table SHW 2005-03-10 DEF14A
-SHW,2002,0.043478,published,table SHW 2005-03-10 DEF14A
-SHW,2003,0.256944,published,table SHW 2005-03-10 DEF14A
-SHW,2004,0.309392,published,table SHW 2005-03-10 DEF14A
-SHW,2005,0.038043,published,table SHW 2006-03-10 DEF14A
-SHW,2006,0.421841,price+dividend,price+dividend SHW proxies
-SHW,2007,-0.068418,price+dividend,price+dividend SHW proxies
-SHW,2008,0.049077,price+dividend,price+dividend SHW proxies
-SHW,2009,0.067323,price+dividend,price+dividend SHW proxies
-SHW,2010,0.377047,price+dividend,price+dividend SHW proxies
-SHW,2011,0.083462,price+dividend,price+dividend SHW proxies
-SHW,2012,0.721375,price+dividend,price+dividend SHW proxies
-SHW,2013,0.214810,price+dividend,price+dividend SHW proxies
-SHW,2014,0.456498,price+dividend,price+dividend SHW proxies
-SHW,2015,-0.001587,price+dividend,price+dividend SHW proxies
-SHW,2016,0.046091,price+dividend,price+dividend SHW proxies
-SHW,2017,0.539187,price+dividend,price+dividend SHW proxies
-SHW,2018,-0.042904,price+dividend,price+dividend SHW proxies
-SHW,2019,0.502414,price+dividend,price+dividend SHW proxies
-SHW,2020,0.268585,price+dividend,price+dividend SHW proxies
-SHW,2021,0.446544,price+dividend,price+dividend SHW proxies
-SHW,2022,-0.319258,price+dividend,price+dividend SHW proxies
-SHW,2023,0.324401,price+dividend,price+dividend SHW proxies
-SHW,2024,0.099038,price+dividend,price+dividend SHW proxies
-SHW,2025,-0.037478,price+dividend,price+dividend SHW proxies
-TRV,2000,0.654676,published,picture TRV 2002-03-20 DEF14A
-TRV,2001,-0.170000,published,picture TRV 2006-03-17 DEF14A
-TRV,2002,-0.200120,published,picture TRV 2006-03-17 DEF14A
-TRV,2003,0.203796,published,picture TRV 2006-03-17 DEF14A
-TRV,2004,-0.037412,published,picture TRV 2006-03-17 DEF14A
-TRV,2005,0.231769,published,picture TRV 2006-03-17 DEF14A
-TRV,2006,0.228284,published,picture 2010-02-18 10-K
-TRV,2007,0.023860,published,picture 2010-02-18 10-K
-TRV,2008,-0.137564,published,picture 2010-02-18 10-K
-TRV,2009,0.133608,published,picture 2010-02-18 10-K
-TRV,2010,0.147600,published,picture 2015-02-12 10-K
-TRV,2011,0.092628,published,picture 2015-02-12 10-K
-TRV,2012,0.247229,published,picture 2015-02-12 10-K
-TRV,2013,0.290044,published,picture 2015-02-12 10-K
-TRV,2014,0.195936,published,picture 2015-02-12 10-K
-TRV,2015,0.090900,published,table TRV 2020-02-13 10-K
-TRV,2016,0.109543,published,table TRV 2020-02-13 10-K
-TRV,2017,0.133757,published,table TRV 2020-02-13 10-K
-TRV,2018,-0.096480,published,table TRV 2020-02-13 10-K
-TRV,2019,0.170094,published,table TRV 2020-02-13 10-K
-TRV,2020,0.053600,published,table TRV 2025-02-13 10-K
-TRV,2021,0.139711,published,table TRV 2025-02-13 10-K
-TRV,2022,0.224101,published,table TRV 2025-02-13 10-K
-TRV,2023,0.039322,published,table TRV 2025-02-13 10-K
-TRV,2024,0.287687,published,table TRV 2025-02-13 10-K
-TRV,2025,0.223811,published,table TRV 2026-02-12 10-K
-UNH,2000,1.311800,published,picture 2005-04-07 DEF14A
-UNH,2001,0.153690,published,picture 2005-04-07 DEF14A
-UNH,2002,0.180346,published,picture 2005-04-07 DEF14A
-UNH,2003,0.393984,published,picture 2005-04-07 DEF14A
-UNH,2004,0.513764,published,picture 2005-04-07 DEF14A
-UNH,2005,0.412200,published,table UNH 2010-02-10 10-K
-UNH,2006,-0.134825,published,table UNH 2010-02-10 10-K
-UNH,2007,0.083729,published,table UNH 2010-02-10 10-K
-UNH,2008,-0.542557,published,table UNH 2010-02-10 10-K
-UNH,2009,0.147598,published,table UNH 2010-02-10 10-K
-UNH,2010,0.198900,published,table UNH 2015-02-10 10-K
-UNH,2011,0.421887,published,table UNH 2015-02-10 10-K
-UNH,2012,0.085880,published,table UNH 2015-02-10 10-K
-UNH,2013,0.410351,published,table UNH 2015-02-10 10-K
-UNH,2014,0.364577,published,table UNH 2015-02-10 10-K
-UNH,2015,0.182600,published,table UNH 2020-02-14 10-K
-UNH,2016,0.384069,published,table UNH 2020-02-14 10-K
-UNH,2017,0.398216,published,table UNH 2020-02-14 10-K
-UNH,2018,0.145198,published,table UNH 2020-02-14 10-K
-UNH,2019,0.199855,published,table UNH 2020-02-14 10-K
-UNH,2020,0.212000,published,table UNH 2025-02-27 10-K
-UNH,2021,0.452228,published,table UNH 2025-02-27 10-K
-UNH,2022,0.069428,published,table UNH 2025-02-27 10-K
-UNH,2023,0.007969,published,table UNH 2025-02-27 10-K
-UNH,2024,-0.024140,published,table UNH 2025-02-27 10-K
-UNH,2025,-0.331108,published,table UNH 2026-03-02 10-K
-UTX,2000,0.224561,published,table UTX 2001-03-23 DEF14A
-UTX,2001,-0.167591,published,table UTX 2005-02-25 DEF14A
-UTX,2002,-0.027236,published,table UTX 2005-02-25 DEF14A
-UTX,2003,0.554034,published,table UTX 2005-02-25 DEF14A
-UTX,2004,0.107259,published,table UTX 2005-02-25 DEF14A
-UTX,2005,0.100474,published,table UTX 2006-03-09 DEF14A
-UTX,2006,0.136574,published,table UTX 2010-02-11 10-K
-UTX,2007,0.244404,published,table UTX 2010-02-11 10-K
-UTX,2008,-0.284292,published,table UTX 2010-02-11 10-K
-UTX,2009,0.332855,published,table UTX 2010-02-11 10-K
-UTX,2010,0.162400,published,table UTX 2015-02-05 10-K
-UTX,2011,-0.049725,published,table UTX 2015-02-05 10-K
-UTX,2012,0.151005,published,table UTX 2015-02-05 10-K
-UTX,2013,0.418672,published,table UTX 2015-02-05 10-K
-UTX,2014,0.031879,published,table UTX 2015-02-05 10-K
-UTX,2015,-0.142348,price+dividend,price+dividend UTX proxies
-UTX,2016,0.168315,price+dividend,price+dividend UTX proxies
-UTX,2017,0.188560,price+dividend,price+dividend UTX proxies
-UTX,2018,-0.143059,price+dividend,price+dividend UTX proxies
-UTX,2019,0.434072,price+dividend,price+dividend UTX proxies
-UTX,2020,-0.167300,published,table UTX 2025-02-03 10-K
-V,2009,0.127464,price+dividend,price+dividend V proxies
-V,2010,0.076328,price+dividend,price+dividend V proxies
-V,2011,0.156343,price+dividend,price+dividend V proxies
-V,2012,0.569062,price+dividend,price+dividend V proxies
-V,2013,0.423760,price+dividend,price+dividend V proxies
-V,2014,0.117059,price+dividend,price+dividend V proxies
-V,2015,0.308150,price+dividend,price+dividend V proxies
-V,2016,0.189205,price+dividend,price+dividend V proxies
-V,2017,0.274547,price+dividend,price+dividend V proxies
-V,2018,0.434008,price+dividend,price+dividend V proxies
-V,2019,0.147711,price+dividend,price+dividend V proxies
-V,2020,0.164293,price+dividend,price+dividend V proxies
-V,2021,0.115517,price+dividend,price+dividend V proxies
-V,2022,-0.200786,price+dividend,price+dividend V proxies
-V,2023,0.297270,price+dividend,price+dividend V proxies
-V,2024,0.197644,price+dividend,price+dividend V proxies
-V,2025,0.243753,price+dividend,price+dividend V proxies
-VZ,2005,-0.221000,published,table VZ 2010-02-26 10-K
-VZ,2006,0.345315,published,table VZ 2010-02-26 10-K
-VZ,2007,0.221374,published,table VZ 2010-02-26 10-K
-VZ,2008,-0.180469,published,table VZ 2010-02-26 10-K
-VZ,2009,0.038132,published,table VZ 2010-02-26 10-K
-VZ,2010,0.231000,published,table VZ 2015-02-23 10-K
-VZ,2011,0.183591,published,table VZ 2015-02-23 10-K
-VZ,2012,0.131091,published,table VZ 2015-02-23 10-K
-VZ,2013,0.185073,published,table VZ 2015-02-23 10-K
-VZ,2014,-0.005632,published,table VZ 2015-02-23 10-K
-VZ,2015,0.036000,published,table VZ 2020-02-21 10-K
-VZ,2016,0.207529,published,table VZ 2020-02-21 10-K
-VZ,2017,0.039968,published,table VZ 2020-02-21 10-K
-VZ,2018,0.112221,published,table VZ 2020-02-21 10-K
-VZ,2019,0.138908,published,table VZ 2020-02-21 10-K
-VZ,2020,-0.001000,published,table VZ 2025-02-12 10-K
-VZ,2021,-0.075075,published,table VZ 2025-02-12 10-K
-VZ,2022,-0.200216,published,table VZ 2025-02-12 10-K
-VZ,2023,0.027064,published,table VZ 2025-02-12 10-K
-VZ,2024,0.131752,published,table VZ 2025-02-12 10-K
-VZ,2025,0.088700,published,pay table VZ 2026-04-06 DEF14A
-WBA,2019,-0.227421,price+dividend,price+dividend WBA proxies
-WBA,2020,-0.224263,price+dividend,price+dividend WBA proxies; August 2020 price derived from the 2024 pay table
-WBA,2021,0.389600,published,pay table WBA 2024-12-13 DEF14A
-WBA,2022,-0.278210,published,pay table WBA 2024-12-13 DEF14A
-WBA,2023,-0.234995,published,pay table WBA 2024-12-13 DEF14A
-WBA,2024,-0.607064,published,pay table WBA 2024-12-13 DEF14A
-WMT,2000,0.040000,published,picture 2005-04-15 DEF14A
-WMT,2001,0.067308,published,picture 2005-04-15 DEF14A
-WMT,2002,-0.198198,published,picture 2005-04-15 DEF14A
-WMT,2003,0.134831,published,picture 2005-04-15 DEF14A
-WMT,2004,-0.019802,published,picture 2005-04-15 DEF14A
-WMT,2005,-0.108588,price+dividend,price+dividend WMT proxies
-WMT,2006,0.048796,price+dividend,price+dividend WMT proxies
-WMT,2007,0.082407,price+dividend,price+dividend WMT proxies
-WMT,2008,-0.052621,price+dividend,price+dividend WMT proxies
-WMT,2009,0.157046,price+dividend,price+dividend WMT proxies
-WMT,2010,0.072057,price+dividend,price+dividend WMT proxies
-WMT,2011,0.120385,price+dividend,price+dividend WMT proxies
-WMT,2012,0.165906,price+dividend,price+dividend WMT proxies
-WMT,2013,0.094496,price+dividend,price+dividend WMT proxies
-WMT,2014,0.163631,price+dividend,price+dividend WMT proxies
-WMT,2015,-0.197500,published,table WMT 2020-03-20 10-K
-WMT,2016,0.035016,published,table WMT 2020-03-20 10-K
-WMT,2017,0.638334,published,table WMT 2020-03-20 10-K
-WMT,2018,-0.079659,published,table WMT 2020-03-20 10-K
-WMT,2019,0.218860,published,table WMT 2020-03-20 10-K
-WMT,2020,0.247700,published,table WMT 2025-03-14 10-K
-WMT,2021,0.010980,published,table WMT 2025-03-14 10-K
-WMT,2022,0.045188,published,table WMT 2025-03-14 10-K
-WMT,2023,0.166186,published,table WMT 2025-03-14 10-K
-WMT,2024,0.803252,published,table WMT 2025-03-14 10-K
-WMT,2025,0.225383,published,table WMT 2026-03-13 10-K
-XOM,2000,0.103139,published,table XOM 2001-04-18 DEF14A
-XOM,2001,-0.072727,published,picture 2005-04-13 DEF14A
-XOM,2002,-0.088235,published,picture 2005-04-13 DEF14A
-XOM,2003,0.204301,published,picture 2005-04-13 DEF14A
-XOM,2004,0.276786,published,picture 2005-04-13 DEF14A
-XOM,2005,0.120000,published,picture XOM 2010-04-13 DEF14A
-XOM,2006,0.383929,published,picture XOM 2010-04-13 DEF14A
-XOM,2007,0.245161,published,picture XOM 2010-04-13 DEF14A
-XOM,2008,-0.129534,published,picture XOM 2010-04-13 DEF14A
-XOM,2009,-0.125000,published,picture XOM 2010-04-13 DEF14A
-XOM,2010,0.097815,price+dividend,price+dividend XOM proxies
-XOM,2011,0.184491,price+dividend,price+dividend XOM proxies
-XOM,2012,0.046838,price+dividend,price+dividend XOM proxies
-XOM,2013,0.197689,price+dividend,price+dividend XOM proxies
-XOM,2014,-0.059783,price+dividend,price+dividend XOM proxies
-XOM,2015,-0.125690,price+dividend,price+dividend XOM proxies
-XOM,2016,0.196151,price+dividend,price+dividend XOM proxies
-XOM,2017,-0.039442,price+dividend,price+dividend XOM proxies
-XOM,2018,-0.146102,price+dividend,price+dividend XOM proxies
-XOM,2019,0.073618,price+dividend,price+dividend XOM proxies
-XOM,2020,-0.359415,price+dividend,price+dividend XOM proxies
+ticker,year,return,method
+AA,2000,-0.181009,published
+AA,2001,0.073171,published
+AA,2002,-0.340909,published
+AA,2003,0.706897,published
+AA,2004,-0.161616,published
+AA,2005,-0.039216,published
+AA,2006,0.041667,published
+AA,2007,0.240000,published
+AA,2008,-0.685484,published
+AA,2009,0.487179,published
+AA,2010,-0.040000,published
+AA,2011,-0.427083,published
+AA,2012,0.018182,published
+AA,2013,0.232143,published
+AAPL,2000,-0.190000,published
+AAPL,2001,-0.395062,published
+AAPL,2002,-0.061224,published
+AAPL,2003,0.413043,published
+AAPL,2004,0.876923,published
+AAPL,2005,1.770000,published
+AAPL,2006,0.433213,published
+AAPL,2007,0.994962,published
+AAPL,2008,-0.258838,published
+AAPL,2009,0.630324,published
+AAPL,2010,0.528902,published
+AAPL,2011,0.380000,published
+AAPL,2012,0.659420,published
+AAPL,2013,-0.257642,published
+AAPL,2014,0.494118,published
+AAPL,2015,0.157480,published
+AAPL,2016,0.000000,published
+AAPL,2017,0.400000,published
+AAPL,2018,0.485714,published
+AAPL,2019,-0.019231,published
+AAPL,2020,1.078431,published
+AAPL,2021,0.320000,published
+AAPL,2022,0.030303,published
+AAPL,2023,0.139706,published
+AAPL,2024,0.341935,published
+AAPL,2025,0.125000,published
+AIG,2005,0.048500,published
+AIG,2006,0.060467,published
+AIG,2007,-0.177354,published
+AIG,2008,-0.970919,published
+AMGN,2000,0.064698,published
+AMGN,2001,-0.117332,published
+AMGN,2002,-0.143465,published
+AMGN,2003,0.278206,published
+AMGN,2004,0.038204,published
+AMGN,2005,0.229343,published
+AMGN,2006,-0.133816,published
+AMGN,2007,-0.320154,published
+AMGN,2008,0.243542,published
+AMGN,2009,-0.020440,published
+AMGN,2010,-0.029500,published
+AMGN,2011,0.182277,published
+AMGN,2012,0.362646,published
+AMGN,2013,0.345187,published
+AMGN,2014,0.423212,published
+AMGN,2015,0.039700,published
+AMGN,2016,-0.075503,published
+AMGN,2017,0.223159,published
+AMGN,2018,0.150889,published
+AMGN,2019,0.276181,published
+AMGN,2020,-0.020000,published
+AMGN,2021,0.008776,published
+AMGN,2022,0.204835,published
+AMGN,2023,0.135169,published
+AMGN,2024,-0.067081,published
+AMGN,2025,0.296558,published
+AMZN,2000,-0.800000,published
+AMZN,2001,-0.300000,published
+AMZN,2002,0.785714,published
+AMZN,2003,1.760000,published
+AMZN,2004,-0.159420,published
+AMZN,2005,0.064574,price+dividend
+AMZN,2006,-0.163097,price+dividend
+AMZN,2007,1.347694,price+dividend
+AMZN,2008,-0.446459,price+dividend
+AMZN,2009,1.623245,price+dividend
+AMZN,2010,0.338091,price+dividend
+AMZN,2011,-0.038333,price+dividend
+AMZN,2012,0.449278,price+dividend
+AMZN,2013,0.589628,price+dividend
+AMZN,2014,-0.221771,price+dividend
+AMZN,2015,1.177831,price+dividend
+AMZN,2016,0.109456,price+dividend
+AMZN,2017,0.559564,price+dividend
+AMZN,2018,0.284317,price+dividend
+AMZN,2019,0.230278,price+dividend
+AMZN,2020,0.762561,price+dividend
+AMZN,2021,0.020000,published
+AMZN,2022,-0.490196,published
+AMZN,2023,0.788462,published
+AMZN,2024,0.451613,published
+AMZN,2025,0.051852,published
+ATT,2000,-0.652632,published
+ATT,2001,0.342857,published
+ATT,2002,-0.276596,published
+ATT,2003,-0.176471,published
+ATT,2004,0.000000,published
+AXP,2000,-0.002986,published
+AXP,2001,-0.345000,published
+AXP,2002,0.001374,published
+AXP,2003,0.374752,published
+AXP,2004,0.175003,published
+AXP,2005,0.050496,published
+AXP,2006,0.190051,price+dividend
+AXP,2007,-0.132191,price+dividend
+AXP,2008,-0.629566,price+dividend
+AXP,2009,1.223181,price+dividend
+AXP,2010,0.076999,price+dividend
+AXP,2011,0.115797,price+dividend
+AXP,2012,0.235531,price+dividend
+AXP,2013,0.593946,price+dividend
+AXP,2014,0.036592,price+dividend
+AXP,2015,-0.242200,published
+AXP,2016,0.085775,published
+AXP,2017,0.362056,published
+AXP,2018,-0.026323,published
+AXP,2019,0.325147,published
+AXP,2020,-0.011500,published
+AXP,2021,0.368842,published
+AXP,2022,-0.085286,published
+AXP,2023,0.286903,published
+AXP,2024,0.603152,published
+AXP,2025,0.260181,published
+BA,2000,0.612613,published
+BA,2001,-0.404404,published
+BA,2002,-0.134569,published
+BA,2003,0.303406,published
+BA,2004,0.248753,published
+BA,2005,0.378308,published
+BA,2006,0.282603,price+dividend
+BA,2007,0.000788,price+dividend
+BA,2008,-0.493597,price+dividend
+BA,2009,0.307945,price+dividend
+BA,2010,0.236653,price+dividend
+BA,2011,0.150015,price+dividend
+BA,2012,0.052079,price+dividend
+BA,2013,0.840167,price+dividend
+BA,2014,-0.024984,price+dividend
+BA,2015,0.141791,price+dividend
+BA,2016,0.109136,price+dividend
+BA,2017,0.932682,price+dividend
+BA,2018,0.117934,price+dividend
+BA,2019,0.035597,price+dividend
+BA,2020,-0.336582,price+dividend
+BA,2021,-0.060000,published
+BA,2022,-0.053191,published
+BA,2023,0.370787,published
+BA,2024,-0.319672,published
+BA,2025,0.216867,published
+BAC,2009,0.072443,price+dividend
+BAC,2010,-0.111554,price+dividend
+BAC,2011,-0.580210,price+dividend
+BAC,2012,1.095324,price+dividend
+BAC,2013,0.344531,price+dividend
+C,2000,0.235300,published
+C,2001,0.000971,published
+C,2002,-0.238415,published
+C,2003,0.415419,published
+C,2004,0.027234,published
+C,2005,0.043800,published
+C,2006,0.188159,published
+C,2007,-0.432672,published
+C,2008,-0.734082,published
+C,2009,-0.505077,published
+CAT,2000,0.033600,published
+CAT,2001,0.136300,published
+CAT,2002,-0.098654,published
+CAT,2003,0.861453,published
+CAT,2004,0.198426,published
+CAT,2005,0.207152,published
+CAT,2006,0.078860,published
+CAT,2007,0.204853,published
+CAT,2008,-0.367894,published
+CAT,2009,0.330981,published
+CAT,2010,0.686800,published
+CAT,2011,-0.015295,published
+CAT,2012,0.015894,published
+CAT,2013,0.034372,published
+CAT,2014,0.034319,published
+CAT,2015,-0.229700,published
+CAT,2016,0.421005,published
+CAT,2017,0.750320,published
+CAT,2018,-0.175583,published
+CAT,2019,0.195125,published
+CAT,2020,0.269700,published
+CAT,2021,0.159486,published
+CAT,2022,0.185980,published
+CAT,2023,0.259507,published
+CAT,2024,0.246601,published
+CAT,2025,0.603075,published
+CRM,2005,1.996226,published
+CRM,2006,0.067715,published
+CRM,2007,0.184364,published
+CRM,2008,-0.487381,published
+CRM,2009,1.388202,published
+CRM,2010,1.032000,published
+CRM,2011,-0.095472,published
+CRM,2012,0.473341,published
+CRM,2013,0.406573,published
+CRM,2014,-0.067209,published
+CRM,2015,0.210000,published
+CRM,2016,0.157025,published
+CRM,2017,0.442857,published
+CRM,2018,0.331683,published
+CRM,2019,0.200743,published
+CRM,2020,0.240000,published
+CRM,2021,0.032258,published
+CRM,2022,-0.281250,published
+CRM,2023,0.673913,published
+CRM,2024,0.214286,published
+CRM,2025,-0.377483,published
+CSCO,2000,1.022059,published
+CSCO,2001,-0.696364,published
+CSCO,2002,-0.379697,published
+CSCO,2003,0.614240,published
+CSCO,2004,0.096445,published
+CSCO,2005,-0.084659,published
+CSCO,2006,-0.055838,published
+CSCO,2007,0.602373,published
+CSCO,2008,-0.225740,published
+CSCO,2009,-0.024503,published
+CSCO,2010,0.054350,published
+CSCO,2011,-0.302700,published
+CSCO,2012,-0.002151,published
+CSCO,2013,0.674044,published
+CSCO,2014,0.050395,published
+CSCO,2015,0.126441,published
+CSCO,2016,0.112600,published
+CSCO,2017,0.068938,published
+CSCO,2018,0.394097,published
+CSCO,2019,0.364717,published
+CSCO,2020,-0.152959,published
+CSCO,2021,0.231300,published
+CSCO,2022,-0.156745,published
+CSCO,2023,0.185496,published
+CSCO,2024,-0.051263,published
+CSCO,2025,0.474482,published
+CVX,2000,0.005711,published
+CVX,2001,0.092300,published
+CVX,2002,-0.231438,published
+CVX,2003,0.351757,published
+CVX,2004,0.254847,published
+CVX,2005,0.113413,published
+CVX,2006,0.330632,price+dividend
+CVX,2007,0.300014,price+dividend
+CVX,2008,-0.180328,price+dividend
+CVX,2009,0.076788,price+dividend
+CVX,2010,0.222107,price+dividend
+CVX,2011,0.199890,price+dividend
+CVX,2012,0.049342,price+dividend
+CVX,2013,0.191141,price+dividend
+CVX,2014,-0.068209,price+dividend
+CVX,2015,-0.159922,price+dividend
+CVX,2016,0.356047,price+dividend
+CVX,2017,0.100340,price+dividend
+CVX,2018,-0.095215,price+dividend
+CVX,2019,0.151485,price+dividend
+CVX,2020,-0.256410,price+dividend
+CVX,2021,0.460000,published
+CVX,2022,0.582192,published
+CVX,2023,-0.138528,published
+CVX,2024,0.015075,published
+CVX,2025,0.099010,published
+DD,2000,-0.244444,published
+DD,2001,-0.091270,published
+DD,2002,0.029112,published
+DD,2003,0.118812,published
+DD,2004,0.103666,published
+DD,2005,-0.110000,published
+DD,2006,0.191011,published
+DD,2007,-0.066038,published
+DD,2008,-0.404040,published
+DD,2009,0.423729,published
+DD,2010,0.550000,published
+DD,2011,-0.050000,published
+DD,2012,0.020000,published
+DD,2013,0.490196,published
+DD,2014,0.171053,published
+DD,2015,-0.028090,published
+DD,2016,0.132948,published
+DD,2017,0.266093,price+dividend
+DD,2018,-0.231520,published
+DD,2019,-0.139648,published
+DIS,2000,0.482014,published
+DIS,2001,-0.506757,published
+DIS,2002,-0.178082,published
+DIS,2003,0.350000,published
+DIS,2004,0.123457,published
+DIS,2005,0.082171,price+dividend
+DIS,2006,0.288962,price+dividend
+DIS,2007,0.122614,price+dividend
+DIS,2008,-0.037511,price+dividend
+DIS,2009,-0.158473,price+dividend
+DIS,2010,0.238148,price+dividend
+DIS,2011,-0.083383,price+dividend
+DIS,2012,0.753316,price+dividend
+DIS,2013,0.261285,price+dividend
+DIS,2014,0.374444,price+dividend
+DIS,2015,0.181091,price+dividend
+DIS,2016,-0.084660,price+dividend
+DIS,2017,0.078290,price+dividend
+DIS,2018,0.203409,price+dividend
+DIS,2019,0.126390,price+dividend
+DIS,2020,-0.050246,price+dividend
+DIS,2021,0.436200,published
+DIS,2022,-0.464072,published
+DIS,2023,-0.140704,published
+DIS,2024,0.193831,published
+DIS,2025,0.192123,published
+DOW,2020,0.065229,price+dividend
+DOW,2021,0.072432,price+dividend
+DOW,2022,-0.062236,price+dividend
+DOW,2023,0.143878,price+dividend
+DOW,2024,-0.217177,price+dividend
+EK,2000,-0.379019,price+dividend
+EK,2001,-0.196546,price+dividend
+EK,2002,0.251784,price+dividend
+EK,2003,-0.234589,price+dividend
+EK,2004,0.275808,price+dividend
+GE,2000,-0.060000,published
+GE,2001,-0.148936,published
+GE,2002,-0.375000,published
+GE,2003,0.300000,published
+GE,2004,0.215385,published
+GE,2005,-0.010000,published
+GE,2006,0.090909,published
+GE,2007,0.027778,published
+GE,2008,-0.540541,published
+GE,2009,-0.039216,published
+GE,2010,0.240000,published
+GE,2011,0.016129,published
+GE,2012,0.206349,published
+GE,2013,0.381579,published
+GE,2014,-0.066667,published
+GE,2015,0.280000,published
+GE,2016,0.039062,published
+GE,2017,-0.428571,published
+GE,2018,-0.552632,published
+GM,2000,-0.280000,published
+GM,2001,0.000000,published
+GM,2002,-0.222222,published
+GM,2003,0.535714,published
+GM,2004,-0.209302,published
+GM,2005,-0.465302,price+dividend
+GM,2006,0.633368,price+dividend
+GM,2007,-0.157227,price+dividend
+GM,2008,-0.851346,price+dividend
+GM,2009,-1.000000,assumption
+GOOGL,2005,1.151875,price+dividend
+GOOGL,2006,0.109965,price+dividend
+GOOGL,2007,0.501650,price+dividend
+GOOGL,2008,-0.555085,price+dividend
+GOOGL,2009,1.015212,price+dividend
+GOOGL,2010,-0.041953,price+dividend
+GOOGL,2011,0.087429,price+dividend
+GOOGL,2012,0.095185,price+dividend
+GOOGL,2013,0.584311,price+dividend
+GOOGL,2014,-0.056794,price+dividend
+GOOGL,2015,0.441641,price+dividend
+GOOGL,2016,0.017051,price+dividend
+GOOGL,2017,0.355757,price+dividend
+GOOGL,2018,-0.010312,price+dividend
+GOOGL,2019,0.291046,price+dividend
+GOOGL,2020,0.310287,price+dividend
+GOOGL,2021,0.651700,published
+GOOGL,2022,-0.386692,published
+GOOGL,2023,0.588253,published
+GOOGL,2024,0.356206,published
+GOOGL,2025,0.654216,published
+GS,2000,0.061300,published
+GS,2001,0.097805,published
+GS,2002,-0.109776,published
+GS,2003,0.231199,published
+GS,2004,0.102428,published
+GS,2005,0.290853,published
+GS,2006,0.512824,price+dividend
+GS,2007,0.131151,price+dividend
+GS,2008,-0.645297,price+dividend
+GS,2009,1.156729,price+dividend
+GS,2010,0.005400,published
+GS,2011,-0.456037,published
+GS,2012,0.433717,published
+GS,2013,0.407856,published
+GS,2014,0.107800,published
+GS,2015,-0.057900,published
+GS,2016,0.349114,published
+GS,2017,0.077419,published
+GS,2018,-0.335183,published
+GS,2019,0.404547,published
+GS,2020,0.174800,published
+GS,2021,0.475911,published
+GS,2022,-0.078609,published
+GS,2023,0.159114,published
+GS,2024,0.520305,published
+GS,2025,0.566099,published
+HD,2000,-0.192800,published
+HD,2001,0.108028,published
+HD,2002,-0.574240,published
+HD,2003,0.711922,published
+HD,2004,0.149103,published
+HD,2005,-0.000323,published
+HD,2006,0.016705,published
+HD,2007,-0.217434,published
+HD,2008,-0.267664,published
+HD,2009,0.350043,published
+HD,2010,0.351100,published
+HD,2011,0.258234,published
+HD,2012,0.532765,published
+HD,2013,0.165867,published
+HD,2014,0.388262,published
+HD,2015,0.228800,published
+HD,2016,0.123372,published
+HD,2017,0.532599,published
+HD,2018,-0.090424,published
+HD,2019,0.270748,published
+HD,2020,0.215800,published
+HD,2021,0.381642,published
+HD,2022,-0.114359,published
+HD,2023,0.153189,published
+HD,2024,0.187806,published
+HD,2025,-0.067832,published
+HON,2000,-0.170000,published
+HON,2001,-0.265060,published
+HON,2002,-0.278689,published
+HON,2003,0.431818,published
+HON,2004,0.079365,published
+HON,2005,0.075500,published
+HON,2006,0.241655,published
+HON,2007,0.386401,published
+HON,2008,-0.453495,published
+HON,2009,0.238189,published
+HON,2010,0.395100,published
+HON,2011,0.048312,published
+HON,2012,0.198496,published
+HON,2013,0.470504,published
+HON,2014,0.115112,published
+HON,2015,0.058000,published
+HON,2016,0.149811,published
+HON,2017,0.351007,published
+HON,2018,-0.082203,published
+HON,2019,0.366945,published
+HON,2020,0.229700,published
+HON,2021,-0.002928,published
+HON,2022,0.049017,published
+HON,2023,0.000233,published
+HON,2024,0.100117,published
+HON,2025,-0.063342,published
+HPQ,2000,0.613095,published
+HPQ,2001,-0.631183,price+dividend
+HPQ,2002,-0.042187,price+dividend
+HPQ,2003,0.427848,price+dividend
+HPQ,2004,-0.146583,price+dividend
+HPQ,2005,0.519829,price+dividend
+HPQ,2006,0.395400,published
+HPQ,2007,0.343844,published
+HPQ,2008,-0.254320,published
+HPQ,2009,0.251448,published
+HPQ,2010,-0.108120,published
+HPQ,2011,-0.359000,published
+HPQ,2012,-0.467395,published
+HPQ,2013,0.809315,published
+IBM,2000,-0.208428,published
+IBM,2001,0.430015,published
+IBM,2002,-0.354770,published
+IBM,2003,0.205093,published
+IBM,2004,0.071915,published
+IBM,2005,-0.158319,published
+IBM,2006,0.197695,published
+IBM,2007,0.128360,published
+IBM,2008,-0.207648,published
+IBM,2009,0.586153,published
+IBM,2010,0.142800,published
+IBM,2011,0.274239,published
+IBM,2012,0.059333,published
+IBM,2013,-0.001815,published
+IBM,2014,-0.123977,published
+IBM,2015,-0.114100,published
+IBM,2016,0.251834,published
+IBM,2017,-0.039766,published
+IBM,2018,-0.225373,published
+IBM,2019,0.235665,published
+IBM,2020,-0.009600,published
+IBM,2021,0.170032,published
+IBM,2022,0.107094,published
+IBM,2023,0.218723,published
+IBM,2024,0.392773,published
+IBM,2025,0.382562,published
+INTC,2000,-0.276271,published
+INTC,2001,0.083333,published
+INTC,2002,-0.487179,published
+INTC,2003,0.900000,published
+INTC,2004,-0.236842,published
+INTC,2005,0.062500,published
+INTC,2006,-0.168224,published
+INTC,2007,0.348315,published
+INTC,2008,-0.458333,published
+INTC,2009,0.492308,published
+INTC,2010,0.060000,published
+INTC,2011,0.216981,published
+INTC,2012,-0.147287,published
+INTC,2013,0.318182,published
+INTC,2014,0.510345,published
+INTC,2015,-0.040000,published
+INTC,2016,0.072917,published
+INTC,2017,0.310680,published
+INTC,2018,0.037037,published
+INTC,2019,0.320000,published
+INTC,2020,-0.196970,published
+INTC,2021,0.113208,published
+INTC,2022,-0.466102,published
+INTC,2023,0.952381,published
+INTC,2024,-0.593496,published
+IP,2000,-0.251534,published
+IP,2001,0.027027,published
+IP,2002,-0.118421,published
+IP,2003,0.268657,published
+IP,2004,0.000000,published
+JNJ,2000,0.142700,published
+JNJ,2001,0.138181,published
+JNJ,2002,-0.078733,published
+JNJ,2003,-0.020698,published
+JNJ,2004,0.251406,published
+JNJ,2005,-0.033385,published
+JNJ,2006,0.124483,published
+JNJ,2007,0.036073,published
+JNJ,2008,-0.077716,published
+JNJ,2009,0.112770,published
+JNJ,2010,-0.005794,published
+JNJ,2011,0.098895,published
+JNJ,2012,0.107963,published
+JNJ,2013,0.345478,published
+JNJ,2014,0.173357,published
+JNJ,2015,0.011600,published
+JNJ,2016,0.153223,published
+JNJ,2017,0.244043,published
+JNJ,2018,-0.051402,published
+JNJ,2019,0.162127,published
+JNJ,2020,0.108500,published
+JNJ,2021,0.114479,published
+JNJ,2022,0.059657,published
+JNJ,2023,-0.086013,published
+JNJ,2024,-0.047973,published
+JNJ,2025,0.474939,published
+JPM,2000,-0.100200,published
+JPM,2001,-0.175372,published
+JPM,2002,-0.306739,published
+JPM,2003,0.530327,published
+JPM,2004,0.062119,published
+JPM,2005,0.056800,published
+JPM,2006,0.254164,published
+JPM,2007,-0.071073,published
+JPM,2008,-0.254061,published
+JPM,2009,0.340919,published
+JPM,2010,0.023000,published
+JPM,2011,-0.199707,published
+JPM,2012,0.361793,published
+JPM,2013,0.367118,published
+JPM,2014,0.098806,published
+JPM,2015,0.083700,published
+JPM,2016,0.345575,published
+JPM,2017,0.267384,published
+JPM,2018,-0.066501,published
+JPM,2019,0.472699,published
+JPM,2020,-0.055200,published
+JPM,2021,0.277307,published
+JPM,2022,-0.125953,published
+JPM,2023,0.307452,published
+JPM,2024,0.442680,published
+JPM,2025,0.373255,published
+KO,2000,0.060000,published
+KO,2001,-0.216981,published
+KO,2002,-0.048193,published
+KO,2003,0.177215,published
+KO,2004,-0.161290,published
+KO,2005,-0.010000,published
+KO,2006,0.232323,published
+KO,2007,0.311475,published
+KO,2008,-0.243750,published
+KO,2009,0.305785,published
+KO,2010,0.190000,published
+KO,2011,0.092437,published
+KO,2012,0.069231,published
+KO,2013,0.172662,published
+KO,2014,0.049080,published
+KO,2015,0.050000,published
+KO,2016,0.000000,published
+KO,2017,0.142857,published
+KO,2018,0.066667,published
+KO,2019,0.203125,published
+KO,2020,0.020000,published
+KO,2021,0.117647,published
+KO,2022,0.105263,published
+KO,2023,-0.039683,published
+KO,2024,0.082645,published
+KO,2025,0.156250,published
+MCD,2000,-0.153005,published
+MCD,2001,-0.211765,published
+MCD,2002,-0.388060,published
+MCD,2003,0.560976,published
+MCD,2004,0.328125,published
+MCD,2005,0.072676,price+dividend
+MCD,2006,0.344306,price+dividend
+MCD,2007,0.362734,price+dividend
+MCD,2008,0.083263,price+dividend
+MCD,2009,0.036983,price+dividend
+MCD,2010,0.265535,price+dividend
+MCD,2011,0.340021,price+dividend
+MCD,2012,-0.092196,price+dividend
+MCD,2013,0.135359,price+dividend
+MCD,2014,-0.000515,price+dividend
+MCD,2015,0.300000,published
+MCD,2016,0.069231,published
+MCD,2017,0.446043,published
+MCD,2018,0.059701,published
+MCD,2019,0.136150,published
+MCD,2020,0.110000,published
+MCD,2021,0.279279,published
+MCD,2022,0.007042,published
+MCD,2023,0.146853,published
+MCD,2024,0.006098,published
+MCD,2025,0.081081,published
+MDLZ,2009,0.055493,price+dividend
+MDLZ,2010,0.201987,price+dividend
+MDLZ,2011,0.222469,price+dividend
+MDLZ,2012,0.113669,price+dividend
+MMM,2000,0.261377,published
+MMM,2001,0.001585,published
+MMM,2002,0.064082,published
+MMM,2003,0.405948,published
+MMM,2004,-0.017451,published
+MMM,2005,-0.034647,published
+MMM,2006,0.029290,price+dividend
+MMM,2007,0.106634,price+dividend
+MMM,2008,-0.293880,price+dividend
+MMM,2009,0.472193,price+dividend
+MMM,2010,0.069312,price+dividend
+MMM,2011,-0.027462,price+dividend
+MMM,2012,0.164933,price+dividend
+MMM,2013,0.537857,price+dividend
+MMM,2014,0.196007,price+dividend
+MMM,2015,-0.058301,price+dividend
+MMM,2016,0.214883,price+dividend
+MMM,2017,0.344403,price+dividend
+MMM,2018,-0.167354,price+dividend
+MMM,2019,-0.043875,price+dividend
+MMM,2020,0.024090,price+dividend
+MMM,2021,0.050000,published
+MMM,2022,-0.295238,published
+MMM,2023,-0.040541,published
+MMM,2024,0.464789,published
+MMM,2025,0.269231,published
+MO,2000,1.000870,price+dividend
+MO,2001,0.092500,price+dividend
+MO,2002,-0.062814,price+dividend
+MO,2003,0.407846,price+dividend
+MO,2004,0.174568,price+dividend
+MO,2005,0.272995,price+dividend
+MO,2006,0.192987,price+dividend
+MO,2007,0.179337,price+dividend
+MO,2008,-0.202831,price+dividend
+MRK,2000,0.416800,published
+MRK,2001,-0.358700,published
+MRK,2002,-0.010759,published
+MRK,2003,-0.113493,published
+MRK,2004,-0.276400,published
+MRK,2005,0.040630,published
+MRK,2006,0.426560,published
+MRK,2007,0.373487,published
+MRK,2008,-0.453097,published
+MRK,2009,0.251974,price+dividend
+MRK,2010,0.028600,published
+MRK,2011,0.095372,published
+MRK,2012,0.131268,published
+MRK,2013,0.268084,published
+MRK,2014,0.169461,published
+MRK,2015,-0.040000,published
+MRK,2016,0.151042,published
+MRK,2017,-0.015385,published
+MRK,2018,0.401654,published
+MRK,2019,0.222951,published
+MRK,2020,-0.072000,published
+MRK,2021,0.018319,published
+MRK,2022,0.493122,published
+MRK,2023,0.009922,published
+MRK,2024,-0.062456,published
+MRK,2025,0.097917,published
+MSFT,2000,-0.112782,published
+MSFT,2001,-0.090000,published
+MSFT,2002,-0.252747,published
+MSFT,2003,-0.058824,published
+MSFT,2004,0.125000,published
+MSFT,2005,-0.027778,published
+MSFT,2006,-0.049565,published
+MSFT,2007,0.281974,price+dividend
+MSFT,2008,-0.051578,price+dividend
+MSFT,2009,-0.117048,price+dividend
+MSFT,2010,-0.010097,price+dividend
+MSFT,2011,0.157757,price+dividend
+MSFT,2012,0.207308,price+dividend
+MSFT,2013,0.159366,price+dividend
+MSFT,2014,0.239543,price+dividend
+MSFT,2015,0.088489,price+dividend
+MSFT,2016,0.191619,price+dividend
+MSFT,2017,0.377565,price+dividend
+MSFT,2018,0.454954,price+dividend
+MSFT,2019,0.377142,price+dividend
+MSFT,2020,0.534413,price+dividend
+MSFT,2021,0.342145,price+dividend
+MSFT,2022,-0.042783,price+dividend
+MSFT,2023,0.336526,price+dividend
+MSFT,2024,0.321284,price+dividend
+MSFT,2025,0.120327,price+dividend
+NKE,2000,-0.030000,published
+NKE,2001,-0.030204,price+dividend
+NKE,2002,0.319465,price+dividend
+NKE,2003,0.051721,price+dividend
+NKE,2004,0.283979,price+dividend
+NKE,2005,0.168658,price+dividend
+NKE,2006,-0.008637,price+dividend
+NKE,2007,0.430955,price+dividend
+NKE,2008,0.220176,price+dividend
+NKE,2009,-0.151236,price+dividend
+NKE,2010,0.287292,price+dividend
+NKE,2011,0.183338,price+dividend
+NKE,2012,0.297454,price+dividend
+NKE,2013,0.154927,price+dividend
+NKE,2014,0.262407,price+dividend
+NKE,2015,0.335977,price+dividend
+NKE,2016,0.098456,price+dividend
+NKE,2017,-0.027707,price+dividend
+NKE,2018,0.369692,price+dividend
+NKE,2019,0.086351,price+dividend
+NKE,2020,0.290316,price+dividend
+NKE,2021,0.395111,price+dividend
+NKE,2022,-0.120328,price+dividend
+NKE,2023,-0.103197,price+dividend
+NKE,2024,-0.083222,price+dividend
+NKE,2025,-0.346028,price+dividend
+NVDA,2000,1.719065,published
+NVDA,2001,1.576906,published
+NVDA,2002,-0.844661,published
+NVDA,2003,1.270413,published
+NVDA,2004,-0.009095,published
+NVDA,2005,1.021400,published
+NVDA,2006,0.360888,published
+NVDA,2007,0.189211,published
+NVDA,2008,-0.690989,published
+NVDA,2009,0.996142,published
+NVDA,2010,0.543900,published
+NVDA,2011,-0.372498,published
+NVDA,2012,-0.162675,published
+NVDA,2013,0.277244,published
+NVDA,2014,0.344272,published
+NVDA,2015,0.414300,published
+NVDA,2016,2.815951,published
+NVDA,2017,1.177046,published
+NVDA,2018,-0.341833,published
+NVDA,2019,0.564024,published
+NVDA,2020,1.077900,published
+NVDA,2021,0.759757,published
+NVDA,2022,-0.107532,published
+NVDA,2023,1.998161,published
+NVDA,2024,1.337503,published
+NVDA,2025,0.316232,published
+PFE,2005,-0.106000,published
+PFE,2006,0.152125,published
+PFE,2007,-0.081553,published
+PFE,2008,-0.168076,published
+PFE,2009,0.081321,published
+PFE,2010,0.003000,published
+PFE,2011,0.288136,published
+PFE,2012,0.203560,published
+PFE,2013,0.262379,published
+PFE,2014,0.052980,published
+PFE,2015,0.071000,published
+PFE,2016,0.044818,published
+PFE,2017,0.157283,published
+PFE,2018,0.248649,published
+PFE,2019,-0.069264,published
+PFE,2020,0.034000,published
+PG,2000,-0.355503,published
+PG,2001,0.192206,published
+PG,2002,0.437183,published
+PG,2003,0.017715,published
+PG,2004,0.244228,published
+PG,2005,-0.012547,published
+PG,2006,0.075626,published
+PG,2007,0.120370,published
+PG,2008,0.016529,published
+PG,2009,-0.138211,published
+PG,2010,0.207547,published
+PG,2011,0.090000,published
+PG,2012,0.000000,published
+PG,2013,0.293578,published
+PG,2014,0.056738,published
+PG,2015,0.026846,published
+PG,2016,0.120000,published
+PG,2017,0.062500,published
+PG,2018,-0.075630,published
+PG,2019,0.454545,published
+PG,2020,0.118750,published
+PG,2021,0.160000,published
+PG,2022,0.086207,published
+PG,2023,0.087302,published
+PG,2024,0.109489,published
+PG,2025,-0.006579,published
+SBC,2000,0.000000,published
+SBC,2001,-0.160000,published
+SBC,2002,-0.285714,published
+SBC,2003,0.016667,published
+SBC,2004,0.049180,published
+SBC,2005,0.000000,published
+SBC,2006,0.540000,published
+SBC,2007,0.201299,published
+SBC,2008,-0.281081,published
+SBC,2009,0.052632,published
+SBC,2010,0.120000,published
+SBC,2011,0.089286,published
+SBC,2012,0.172131,published
+SBC,2013,0.097902,published
+SBC,2014,0.006369,published
+SBC,2015,0.080679,price+dividend
+SHW,2000,0.280000,published
+SHW,2001,0.078125,published
+SHW,2002,0.043478,published
+SHW,2003,0.256944,published
+SHW,2004,0.309392,published
+SHW,2005,0.038043,published
+SHW,2006,0.421841,price+dividend
+SHW,2007,-0.068418,price+dividend
+SHW,2008,0.049077,price+dividend
+SHW,2009,0.067323,price+dividend
+SHW,2010,0.377047,price+dividend
+SHW,2011,0.083462,price+dividend
+SHW,2012,0.721375,price+dividend
+SHW,2013,0.214810,price+dividend
+SHW,2014,0.456498,price+dividend
+SHW,2015,-0.001587,price+dividend
+SHW,2016,0.046091,price+dividend
+SHW,2017,0.539187,price+dividend
+SHW,2018,-0.042904,price+dividend
+SHW,2019,0.502414,price+dividend
+SHW,2020,0.268585,price+dividend
+SHW,2021,0.446544,price+dividend
+SHW,2022,-0.319258,price+dividend
+SHW,2023,0.324401,price+dividend
+SHW,2024,0.099038,price+dividend
+SHW,2025,-0.037478,price+dividend
+TRV,2000,0.654676,published
+TRV,2001,-0.170000,published
+TRV,2002,-0.200120,published
+TRV,2003,0.203796,published
+TRV,2004,-0.037412,published
+TRV,2005,0.231769,published
+TRV,2006,0.228284,published
+TRV,2007,0.023860,published
+TRV,2008,-0.137564,published
+TRV,2009,0.133608,published
+TRV,2010,0.147600,published
+TRV,2011,0.092628,published
+TRV,2012,0.247229,published
+TRV,2013,0.290044,published
+TRV,2014,0.195936,published
+TRV,2015,0.090900,published
+TRV,2016,0.109543,published
+TRV,2017,0.133757,published
+TRV,2018,-0.096480,published
+TRV,2019,0.170094,published
+TRV,2020,0.053600,published
+TRV,2021,0.139711,published
+TRV,2022,0.224101,published
+TRV,2023,0.039322,published
+TRV,2024,0.287687,published
+TRV,2025,0.223811,published
+UNH,2000,1.311800,published
+UNH,2001,0.153690,published
+UNH,2002,0.180346,published
+UNH,2003,0.393984,published
+UNH,2004,0.513764,published
+UNH,2005,0.412200,published
+UNH,2006,-0.134825,published
+UNH,2007,0.083729,published
+UNH,2008,-0.542557,published
+UNH,2009,0.147598,published
+UNH,2010,0.198900,published
+UNH,2011,0.421887,published
+UNH,2012,0.085880,published
+UNH,2013,0.410351,published
+UNH,2014,0.364577,published
+UNH,2015,0.182600,published
+UNH,2016,0.384069,published
+UNH,2017,0.398216,published
+UNH,2018,0.145198,published
+UNH,2019,0.199855,published
+UNH,2020,0.212000,published
+UNH,2021,0.452228,published
+UNH,2022,0.069428,published
+UNH,2023,0.007969,published
+UNH,2024,-0.024140,published
+UNH,2025,-0.331108,published
+UTX,2000,0.224561,published
+UTX,2001,-0.167591,published
+UTX,2002,-0.027236,published
+UTX,2003,0.554034,published
+UTX,2004,0.107259,published
+UTX,2005,0.100474,published
+UTX,2006,0.136574,published
+UTX,2007,0.244404,published
+UTX,2008,-0.284292,published
+UTX,2009,0.332855,published
+UTX,2010,0.162400,published
+UTX,2011,-0.049725,published
+UTX,2012,0.151005,published
+UTX,2013,0.418672,published
+UTX,2014,0.031879,published
+UTX,2015,-0.142348,price+dividend
+UTX,2016,0.168315,price+dividend
+UTX,2017,0.188560,price+dividend
+UTX,2018,-0.143059,price+dividend
+UTX,2019,0.434072,price+dividend
+UTX,2020,-0.167300,published
+V,2009,0.127464,price+dividend
+V,2010,0.076328,price+dividend
+V,2011,0.156343,price+dividend
+V,2012,0.569062,price+dividend
+V,2013,0.423760,price+dividend
+V,2014,0.117059,price+dividend
+V,2015,0.308150,price+dividend
+V,2016,0.189205,price+dividend
+V,2017,0.274547,price+dividend
+V,2018,0.434008,price+dividend
+V,2019,0.147711,price+dividend
+V,2020,0.164293,price+dividend
+V,2021,0.115517,price+dividend
+V,2022,-0.200786,price+dividend
+V,2023,0.297270,price+dividend
+V,2024,0.197644,price+dividend
+V,2025,0.243753,price+dividend
+VZ,2005,-0.221000,published
+VZ,2006,0.345315,published
+VZ,2007,0.221374,published
+VZ,2008,-0.180469,published
+VZ,2009,0.038132,published
+VZ,2010,0.231000,published
+VZ,2011,0.183591,published
+VZ,2012,0.131091,published
+VZ,2013,0.185073,published
+VZ,2014,-0.005632,published
+VZ,2015,0.036000,published
+VZ,2016,0.207529,published
+VZ,2017,0.039968,published
+VZ,2018,0.112221,published
+VZ,2019,0.138908,published
+VZ,2020,-0.001000,published
+VZ,2021,-0.075075,published
+VZ,2022,-0.200216,published
+VZ,2023,0.027064,published
+VZ,2024,0.131752,published
+VZ,2025,0.088700,published
+WBA,2019,-0.227421,price+dividend
+WBA,2020,-0.224263,price+dividend
+WBA,2021,0.389600,published
+WBA,2022,-0.278210,published
+WBA,2023,-0.234995,published
+WBA,2024,-0.607064,published
+WMT,2000,0.040000,published
+WMT,2001,0.067308,published
+WMT,2002,-0.198198,published
+WMT,2003,0.134831,published
+WMT,2004,-0.019802,published
+WMT,2005,-0.108588,price+dividend
+WMT,2006,0.048796,price+dividend
+WMT,2007,0.082407,price+dividend
+WMT,2008,-0.052621,price+dividend
+WMT,2009,0.157046,price+dividend
+WMT,2010,0.072057,price+dividend
+WMT,2011,0.120385,price+dividend
+WMT,2012,0.165906,price+dividend
+WMT,2013,0.094496,price+dividend
+WMT,2014,0.163631,price+dividend
+WMT,2015,-0.197500,published
+WMT,2016,0.035016,published
+WMT,2017,0.638334,published
+WMT,2018,-0.079659,published
+WMT,2019,0.218860,published
+WMT,2020,0.247700,published
+WMT,2021,0.010980,published
+WMT,2022,0.045188,published
+WMT,2023,0.166186,published
+WMT,2024,0.803252,published
+WMT,2025,0.225383,published
+XOM,2000,0.103139,published
+XOM,2001,-0.072727,published
+XOM,2002,-0.088235,published
+XOM,2003,0.204301,published
+XOM,2004,0.276786,published
+XOM,2005,0.120000,published
+XOM,2006,0.383929,published
+XOM,2007,0.245161,published
+XOM,2008,-0.129534,published
+XOM,2009,-0.125000,published
+XOM,2010,0.097815,price+dividend
+XOM,2011,0.184491,price+dividend
+XOM,2012,0.046838,price+dividend
+XOM,2013,0.197689,price+dividend
+XOM,2014,-0.059783,price+dividend
+XOM,2015,-0.125690,price+dividend
+XOM,2016,0.196151,price+dividend
+XOM,2017,-0.039442,price+dividend
+XOM,2018,-0.146102,price+dividend
+XOM,2019,0.073618,price+dividend
+XOM,2020,-0.359415,price+dividend
