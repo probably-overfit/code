@@ -12,7 +12,7 @@ Each script is the code shown in the video, ready to copy and run.
 | 3. In-sample vs out-of-sample | [This Strategy Beat the Market for 6 Years. Then 2026 Happened.](https://www.youtube.com/watch?v=mpR81TtiRbc) | [out_of_sample.py](how-backtests-lie/episode-03/out_of_sample.py) |
 | 4. Lookahead bias | [One Typo Made This Backtest Beat the Market](https://www.youtube.com/watch?v=oYgYGors4D0) | [lookahead.py](how-backtests-lie/episode-04/lookahead.py) |
 | 5. Trading costs and slippage | [This Strategy Beat the Market. Until It Paid for Its Trades.](https://www.youtube.com/watch?v=sA2s35RNXjM) | [trading_costs.py](how-backtests-lie/episode-05/trading_costs.py) |
-| 6. Survivorship bias | (video link after publishing) | [todays_dow.py](how-backtests-lie/episode-06/todays_dow.py) |
+| 6. Survivorship bias | [This Boring Strategy Turned $10,000 Into $400,000. It Cheated.](https://www.youtube.com/watch?v=spraksA0iQE) | [todays_dow.py](how-backtests-lie/episode-06/todays_dow.py) |
 
 ## Running it
 

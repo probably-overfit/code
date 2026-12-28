@@ -1,5 +1,5 @@
 # How Backtests Lie, episode 6: "Survivorship bias"
-# Video: (link after publishing)
+# Video: https://www.youtube.com/watch?v=spraksA0iQE
 #
 # One rule on two lists of companies, 2000-2025, as in the video.
 #   The rule: every January, put equal money in all 30 companies of the Dow. Hold a year, dividends included, repeat.
